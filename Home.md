@@ -2,7 +2,7 @@ Welcome to the Office and SharePoint Developers Patterns and Practices Wiki !
 
 You can find additional details on the Office 365 Developer Patterns and Practices from this wiki. We will be expanding this as we add new content and have additional information to share. 
 
-General information
+**General information**
 * Announcements latest update from the core team
 * Structure and approach with PnP program
 * How do I contribute or get started?
@@ -10,11 +10,11 @@ General information
 * Branching process
 * Monthly community call schedule and connection details
 
-Information on provide patterns and practices
+**Information on provide patterns and practices**
 * Introduction to the core component
 * Channel9 videos for the most important samples and scenarios
 
-Notice that some of the links or currently place holders for more additional content. Each of the samples and solutions has an accompanying read me file that outlines the info you need to know about the sample to get it set up and running. This is either in word or in markdown format, depending if the conversion to markdown has already happened.
+_Notice_ that some of the links or currently place holders for more additional content. Each of the samples and solutions has an accompanying read me file that outlines the info you need to know about the sample to get it set up and running. This is either in word or in markdown format, depending if the conversion to markdown has already happened.
 
 If you have any questions for the PnP core team members, please use the [Office 365 Developer Patterns and Practices Yammer Group](https://www.yammer.com/itpronetwork/#/threads/inGroup?type=in_group&feedId=4597220).
 
