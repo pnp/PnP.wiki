@@ -8,4 +8,4 @@ Here are the currently recorded Channel 9 videos for your consumption. Each vide
 
 
 
-_Notice _that we are constantly evolving the samples, so there might be small changes in the code comparing what was recorded, but the key pattern has stayed the same.
+_Notice_ that we are constantly evolving the samples, so there might be small changes in the code comparing what was recorded, but the key pattern has stayed the same.
