@@ -1,4 +1,4 @@
-Welcome to the Office and SharePoint Developers Patterns and Practices Wiki !
+# Welcome to the Office and SharePoint Developers Patterns and Practices Wiki !
 
 You can find additional details on the Office 365 Developer Patterns and Practices from this wiki. We will be expanding this as we add new content and have additional information to share. 
 
@@ -8,6 +8,8 @@ You can find additional details on the Office 365 Developer Patterns and Practic
 * How do I contribute or get started?
 * Working method with GitHub
 * Branching process
+* Roadmap
+* Unit testing pattern for core component
 * Monthly community call schedule and connection details
 
 **Information on provide patterns and practices**
