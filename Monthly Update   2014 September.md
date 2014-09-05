@@ -5,6 +5,7 @@ Be sure to also check the latest discussions from the [Office 365 Patterns and P
 
 ## Latest changes and topics 
 
+* First Office 365 Developer Patterns & Practices [community calls scheduled](https://github.com/OfficeDev/PnP/wiki/Community-call). Latest development actions, direction, discussion and input. 
 * Lot of development on the core component area to drive the quality 
 * [Introduction to Office 365 Patterns and Practices program](http://blogs.msdn.com/b/vesku/archive/2014/09/03/office-365-developer-patterns-and-practices-introduction-to-the-program.aspx)
 * Conversion from old word documents to md format continues. There are still some Samples to go through, but great progress on this side as well.
