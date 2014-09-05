@@ -12,6 +12,8 @@ Be sure to also check the latest discussions from the [Office 365 Patterns and P
 * Overall governance model established and [documented in high level](https://github.com/OfficeDev/PnP/wiki/Structure-and-high-level-working-model)
 * Unit tests creation has started for the Core component with [agreed pattern](https://github.com/OfficeDev/PnP/wiki/Unit-testing-for-Core-Component)
 * [PnP wiki](https://github.com/OfficeDev/PnP/wiki) has been updated to include most common questions and details on direction of the PnP program
+* Numerous new contributions on the different patterns and samples
+* New [reusable presentations](https://github.com/OfficeDev/PnP/tree/dev) with app model related content for community use
 
 ## Key contributors during August 2014
 Here’s the most activate contributors during August. We are looking forward with continue working with such talent and hoping to get more additional people involved on this joint effort on helping community in the transition towards Office 365 and SharePoint app model techniques.
