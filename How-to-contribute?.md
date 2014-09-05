@@ -4,7 +4,7 @@ You can contribute Office 365 Patterns and Practices program multiple different 
 * Perform code contributions in GitHub using pull requests
 
 
-# Getting started with the GitHub 
+## Getting started with the GitHub 
 Quick start on how to get started with GitHub contributions.
 
 * Fork from the main repo to your own repo
