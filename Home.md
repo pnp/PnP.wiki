@@ -8,7 +8,7 @@ You can find additional details on the Office 365 Developer Patterns and Practic
 * [How do I contribute or get started?](https://github.com/OfficeDev/PnP/wiki/How-to-contribute%3F)
 * [Roadmap](https://github.com/OfficeDev/PnP/wiki/Roadmap)
 * [Unit testing pattern for core component](https://github.com/OfficeDev/PnP/wiki/Unit-testing-for-Core-Component)
-* Monthly community call schedule and connection details
+* [Monthly community call schedule and connection details](https://github.com/OfficeDev/PnP/wiki/Community-call)
 
 **Information on provide patterns and practices**
 * [Introduction to the core component](https://github.com/OfficeDev/PnP/tree/master/OfficeDevPnP.Core)
