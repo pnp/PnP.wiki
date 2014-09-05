@@ -8,13 +8,13 @@ Be sure to also check the latest discussions from the [Office 365 Patterns and P
 ## Key contributors during August
 Here’s the most activate contributors during August. We are looking forward with continue working with such talent and hoping to get more additional people involved on this joint effort on helping community in the transition towards Office 365 and SharePoint app model techniques.
 
-* Erwin Van Hunen (Knowit AB) - [@erwinvanhunen](https://github.com/erwinvanhunen)
-* Patrik Björklund (Alloc IT)
-* Sly Gryphon (Readify)
-* Vardhaman Deshpande (Content and Code)
-* Andew Connell (@andrewconnell)
-* Todd Baginski (Canviz LLC)
-* Benny Zhang (Canviz LLC)
+* Erwin Van Hunen (Knowit AB) - [@knowsharepoint](https://twitter.com/knowsharepoint)
+* Patrik Björklund (Alloc IT) - [@pbjorklund](https://twitter.com/pbjorklund)
+* Sly Gryphon (Readify) - [sgryphon](https://twitter.com/sgryphon)
+* Vardhaman Deshpande (Content and Code) - [vrdmn](https://twitter.com/vrdmn)
+* Andew Connell - [@andrewconnell](https://twitter.com/andrewconnell)
+* Todd Baginski (Canviz LLC) - [@toddbaginski](https://twitter.com/toddbaginski)
+* Benny Zhang (Canviz LLC) 
 * Leo Qian (Canviz LLC)
 * Tyler Lu (Canviz LLC)
 * Cindy Yan (Canviz LLC)
@@ -26,12 +26,12 @@ Here’s the most activate contributors during August. We are looking forward wi
 
 Here’s also the internal people who have been closely involved on the PnP work. 
 
-* Bert Jansen (Microsoft)
-* Brian Michely (Microsoft)
-* Frank Marasco (Microsoft)
-* Jeremy Thake (Microsoft)
-* Richard diZerega (Microsoft)
-* Suman Chakrabarti (Microsoft)
-* Steve Walker (Microsoft)
-* Vesa Juvonen (Microsoft)
+* Bert Jansen (Microsoft) 
+* Brian Michely (Microsoft) - [@brianmichely](https://twitter.com/brianmichely)
+* Frank Marasco (Microsoft) - [@frank_marasco](https://twitter.com/frank_marasco)
+* Jeremy Thake (Microsoft) - [@jthake](https://twitter.com/jthake)
+* Richard diZerega (Microsoft) - [@richdizz](https://twitter.com/richdizz)
+* Suman Chakrabarti (Microsoft) - [@sumanch](https://twitter.com/sumanch)
+* Steve Walker (Microsoft) - [@sharepointing](https://twitter.com/sharepointing)
+* Vesa Juvonen (Microsoft) - [@vesajuvonen](https://twitter.com/vesajuvonen)
 
