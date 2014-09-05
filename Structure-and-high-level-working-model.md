@@ -1,8 +1,8 @@
 This is high level plan on how to start contribution and how we will release new monthly versions of the package. 
 
-* Use ‘Dev’ branch for your development and contributions
-* We will do monthly releases of the ‘Main’ branch with more detailed testing
-* We will do monthly release communications to the official Office blog, including credits for the active contributed persons in GitHub
+* Use ‘_Dev_’ branch for your development and contributions
+* We will do monthly releases of the ‘_Main_’ branch with more detailed testing
+* We will do monthly release communications to this wiki, including credits for the active contributed persons in GitHub. 
 * We will start monthly web casts on showing latest development and the next steps in the roadmap. More detailed contact information for this in our Yammer group when schedule is locked. We are expecting to have the first session on mid-September.
 * We are working on converting existing word documents to markdown format and to have additional content on the demonstrated patterns and practices in MSDN, dev.office.com and in the PnP wiki
 * We are working gradually to get the v1.0 of the core component out. Right now the component is in 0.5 version level due constantly evolving code. All changes are introduced in way that we should have full backward compatibility for previously used methods. Old methods are marked to be deprecated.
