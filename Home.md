@@ -14,7 +14,7 @@ You can find additional details on the Office 365 Developer Patterns and Practic
 * [Introduction to the core component](https://github.com/OfficeDev/PnP/tree/master/OfficeDevPnP.Core)
 * [Channel9 videos for the most important samples and scenarios](https://github.com/OfficeDev/PnP/wiki/Channel-9-videos-for-PnP-samples)
 
-_Notice_ that some of the links or currently place holders for more additional content. Each of the samples and solutions has an accompanying read me file that outlines the info you need to know about the sample to get it set up and running. This is either in word or in markdown format, depending if the conversion to markdown has already happened.
+_Notice_ that each of the samples and solutions has an accompanying read me file that outlines the info you need to know about the sample to get it set up and running. This is either in word or in markdown format, depending if the conversion to markdown has already happened.
 
 If you have any questions for the PnP core team members, please use the [Office 365 Developer Patterns and Practices Yammer Group](https://www.yammer.com/itpronetwork/#/threads/inGroup?type=in_group&feedId=4597220).
 
