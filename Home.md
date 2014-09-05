@@ -3,7 +3,7 @@
 You can find additional details on the Office 365 Developer Patterns and Practices from this wiki. We will be expanding this as we add new content and have additional information to share. 
 
 **General information**
-* Announcements latest update from the core team
+* [Latest monthly announcement - September 2014](https://github.com/OfficeDev/PnP/wiki/Monthly-Update---2014-September)
 * Structure and approach with PnP program
 * How do I contribute or get started?
 * Working method with GitHub
