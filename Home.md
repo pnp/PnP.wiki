@@ -5,7 +5,7 @@ You can find additional details on the Office 365 Developer Patterns and Practic
 **General information**
 * [Latest monthly announcement - September 2014](https://github.com/OfficeDev/PnP/wiki/Monthly-Update---2014-September) **!!**
 * [Structure and approach with PnP program](https://github.com/OfficeDev/PnP/wiki/Structure-and-high-level-working-model)
-* How do I contribute or get started?
+* [How do I contribute or get started?](https://github.com/OfficeDev/PnP/wiki/How-to-contribute%3F)
 * [Roadmap](https://github.com/OfficeDev/PnP/wiki/Roadmap)
 * [Unit testing pattern for core component](https://github.com/OfficeDev/PnP/wiki/Unit-testing-for-Core-Component)
 * Monthly community call schedule and connection details
