@@ -5,7 +5,10 @@ Be sure to also check the latest discussions from the [Office 365 Patterns and P
 
 ## Latest changes and topics 
 
-## Key contributors during August
+* Lot of development on the core component area to drive the quality 
+* [Introduction to Office 365 Patterns and Practices program](http://blogs.msdn.com/b/vesku/archive/2014/09/03/office-365-developer-patterns-and-practices-introduction-to-the-program.aspx)
+
+## Key contributors during August 2014
 Here’s the most activate contributors during August. We are looking forward with continue working with such talent and hoping to get more additional people involved on this joint effort on helping community in the transition towards Office 365 and SharePoint app model techniques.
 
 * Erwin Van Hunen (Knowit AB) - [@knowsharepoint](https://twitter.com/knowsharepoint)
