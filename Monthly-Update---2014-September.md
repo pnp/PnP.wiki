@@ -8,7 +8,7 @@ Be sure to also check the latest discussions from the [Office 365 Patterns and P
 ## Key contributors during August
 Here’s the most activate contributors during August. We are looking forward with continue working with such talent and hoping to get more additional people involved on this joint effort on helping community in the transition towards Office 365 and SharePoint app model techniques.
 
-* Erwin Van Hunen (Knowit AB)
+* Erwin Van Hunen (Knowit AB) - [@erwinvanhunen](https://github.com/erwinvanhunen)
 * Patrik Björklund (Alloc IT)
 * Sly Gryphon (Readify)
 * Vardhaman Deshpande (Content and Code)
