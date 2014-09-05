@@ -9,7 +9,7 @@ These are the areas where we will be concentrating on upcoming months.
 * Office client side patterns
 * JavaScript patterns
 * Improvement to core component
-* Unit testing for core component
+* [Unit testing for core component](https://github.com/OfficeDev/PnP/wiki/Unit-testing-for-Core-Component)
 * Logging for core component
 
 We need your help on this to ensure that content is relevant for the field. If you have commitment and willingness to help the SharePoint community on this journey, please join us on this journey by contributing to the GitHub or simply by providing feedback using our [Yammer group](http://aka.ms/OfficeDevPnPYammer). Your input is vital for the success of this program.
