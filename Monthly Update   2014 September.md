@@ -16,7 +16,7 @@ Be sure to also check the latest discussions from the [Office 365 Patterns and P
 * New [reusable presentations](https://github.com/OfficeDev/PnP/tree/dev) with app model related content for community use
 
 ## Key contributors during August 2014
-Here’s the most activate contributors during August. We are looking forward with continue working with such talent and hoping to get more additional people involved on this joint effort on helping community in the transition towards Office 365 and SharePoint app model techniques.
+Here’s the most activate contributors during August. We are looking forward with continue working with such a talent and hoping to get more additional people involved on this joint effort on helping community in the transition towards Office 365 and SharePoint app model techniques.
 
 * Erwin Van Hunen (Knowit AB) - [@knowsharepoint](https://twitter.com/knowsharepoint)
 * Patrik Björklund (Alloc IT) - [@pbjorklund](https://twitter.com/pbjorklund)
