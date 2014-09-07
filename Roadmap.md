@@ -3,14 +3,20 @@ Currently we are lacking lot of critical elements to match the shared content wi
 
 Similarly as we do more agile releases with the Office 365 service, we needed to start with somewhere and now we can work together with the community to build the missing pieces. We are committed to drive the Office 365 Patterns & Practices to the similar direction as the previous P&P programs, but still keep the barrier of entry as easy as possible also for new developers.
 
-These are the areas where we will be concentrating on upcoming months.
-* General development guidance aligned with the product and service roadmap
+These are the areas where we will be concentrating on upcoming months from technical perspective.
 * New patterns for SP side
 * Office client side patterns
 * JavaScript patterns
 * Improvement to core component
 * [Unit testing for core component](https://github.com/OfficeDev/PnP/wiki/Unit-testing-for-Core-Component)
 * Logging for core component
+
+Here's also some non-code or technical topics in our radar
+* General development guidance aligned with the product and service roadmap
+* Design patterns for App model based implementation
+* Transformation guidance for existing customizations
+* App model impact for enterprise architecture
+* Content migration for app model implementation
 
 We need your help on this to ensure that content is relevant for the field. If you have commitment and willingness to help the SharePoint community on this journey, please join us on this journey by contributing to the GitHub or simply by providing feedback using our [Yammer group](http://aka.ms/OfficeDevPnPYammer). Your input is vital for the success of this program.
 
