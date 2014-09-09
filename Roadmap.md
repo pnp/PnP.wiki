@@ -13,6 +13,7 @@ These are the areas where we will be concentrating on upcoming months from techn
 
 Here's also some non-code or technical topics in our radar
 * General development guidance aligned with the product and service roadmap
+* Application Life Cycle for app model
 * Design patterns for App model based implementation
 * Transformation guidance for existing customizations
 * App model impact for enterprise architecture
