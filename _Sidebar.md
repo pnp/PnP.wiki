@@ -1,1 +1,2 @@
-Remember, We are focused initially on common customization patterns that are employed using traditional farm solutions in SharePoint. We will be expanding to include Office Client apps and O365 Apps moving forward as well but we feel there is a real need to show the SharePoint dev community how to approach the new app model. 
+- [Home](https://github.com/OfficeDev/PnP/wiki)
+- [Dev](https://github.com/OfficeDev/PnP/tree/dev)branch for latest
