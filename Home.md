@@ -18,3 +18,5 @@ _Notice_ that each of the samples and solutions has an accompanying read me file
 
 If you have any questions for the PnP core team members, please use the [Office 365 Developer Patterns and Practices Yammer Group](https://www.yammer.com/itpronetwork/#/threads/inGroup?type=in_group&feedId=4597220).
 
+![](https://camo.githubusercontent.com/a732087ed949b0f2f84f5f02b8c79f1a9dd96f65/687474703a2f2f692e696d6775722e636f6d2f6c3031686876452e706e67)
+
