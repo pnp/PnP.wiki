@@ -1,2 +1,2 @@
 - [Home](https://github.com/OfficeDev/PnP/wiki)
-- [Dev](https://github.com/OfficeDev/PnP/tree/dev)branch for latest
+- [Dev branch ](https://github.com/OfficeDev/PnP/tree/dev) for latest code and presentations
