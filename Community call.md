@@ -16,6 +16,7 @@ Check the suitable phone number for your from here: [https://join.microsoft.com/
 * Upcoming Master merge
 * General working model - how to contribute and what to contribute
 * Nuget model discussion for the core component even before v1.0
+* Continuous integration plans
 * Latest changes from past month
 * General documentation areas what we are planning to start working 
 
