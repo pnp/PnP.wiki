@@ -12,7 +12,7 @@ Check the suitable phone number for your from here: [https://join.microsoft.com/
 ---
 ## Agenda for September 16th call.
 
-* Introduction for the core team – who are these people
+* Introduction for the core team – Who are these people?
 * Upcoming Master merge
 * General working model - how to contribute and what to contribute
 * Nuget model discussion for the core component even before v1.0
