@@ -1,4 +1,4 @@
-# Welcome to the Office and SharePoint Developers Patterns and Practices Wiki !
+# Welcome to the Office 365 Developer Patterns and Practices
 
 You can find additional details on the Office 365 Developer Patterns and Practices from this wiki. We will be expanding this as we add new content and have additional information to share. 
 
