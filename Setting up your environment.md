@@ -1,5 +1,3 @@
-# Setting up your environment
-
 Below instructions explain how you can prepare your environment to use the Office 365 Developer Patterns and Practices source but also how you can contribute.
 
 ## Forking the Office 365 Developer Patterns and Practices repository ##
