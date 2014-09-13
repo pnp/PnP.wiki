@@ -6,8 +6,8 @@ Office 365 Developer Patterns and Practices is a **community project** and we re
 -  [Preparing a contribution and letting the PnP core team know via pull request](https://github.com/OfficeDev/PnP/wiki/Preparing-a-contribution-and-letting-the-PnP-core-team-know-via-pull-request)
 
 
-If you're a member of the Office 365 Developer Patterns and Practices **core team** one of the activies you do is **merging pull requests** that are created by the contributors. Below instructions describe how the above model (everyone works in their own forked repo) can be extended for core members.
+If you're a member of the Office 365 Developer Patterns and Practices **core team** one of the activities you do is **merging pull requests** that are created by the contributors. Below instructions describe how the above model (everyone works in their own forked repo) can be extended for core members.
 -  [Merging a pull request for PnP core team members](https://github.com/OfficeDev/PnP/wiki/Merging-a-pull-request---for-PnP-core-team-members)
 
-Thanks for spending your time and energy to furhter enhance this project!
+Thanks for spending your time and energy to further enhance this project!
 
