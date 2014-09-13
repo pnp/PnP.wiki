@@ -1,4 +1,3 @@
-# Preparing a contribution and letting the PnP core team know via pull request
 The previous "Setting up your environment" instructions got you to a git repo using the feature1 branch which is ready for your changes changes. We'll now explain how to make changes, commit them and create a pull request.
 
 ## Make changes to your local copy of the forked PnP repository ##
