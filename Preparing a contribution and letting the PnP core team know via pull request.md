@@ -29,7 +29,7 @@ Final step is pushing your changes to the github server. This is done by clickin
 ## Creating a pull request to submit your changes to the PnP team ##
 You created this nice new sample or fixed a bug and now you want to see your changes being included in the main PnP repository. To automate this process the concept of pull requests has been setup. You prepare your changes and notify the main PnP repository owners. They can *pull* your changes in the main repository, hence the name pull request.
 
-Go to your forked repository on the github site and select your the branch (e.g. feature1) you want to create a pull request for:
+Go to your forked repository on the github site and select your branch (e.g. feature1) you want to create a pull request for:
 
 ![](http://i.imgur.com/yQiyBoP.png)
 
