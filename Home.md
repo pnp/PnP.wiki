@@ -24,7 +24,7 @@ If you have any questions for the PnP core team members, please use the [Office 
 # FAQ
 
 ### I'm not familiar with the code, where can I get help or assistance?
-The [Patterns and Practices Yammer Group](https://www.yammer.com/itpronetwork/#/threads/inGroup?type=in_group&feedId=4597220) is the place for discussing the Patterns and Practices code samples.
+The [Patterns and Practices Yammer Group](http://aka.ms/OfficeDevPnPYammer) is the place for discussing the Patterns and Practices code samples.
 
 ### I've used PnP for SharePoint 2007 and 2010 in the past, this looks slightly different. Why?
 SharePoint 2007 and 2010 Patterns and Practices releases were for server side SharePoint development and were created to provide reference patterns for that. With the app model, all the generic [Patterns and Practices guidance](http://msdn.microsoft.com/en-us/library/ff921345.aspx) apply, but field has been specifically struggling with the different models for using the app model approaches. With the Office 365 Developer PnP we wanted to concentrate first on showing patterns and practices for the app model in simplest possible way for helping not only experienced developers, rather the whole community on the different options.
