@@ -12,6 +12,8 @@ Check the suitable phone number for your from here: [https://join.microsoft.com/
 ---
 ## Agenda for September 16th call.
 
+https://join.microsoft.com/meet/vesaj/5DMTT55D
+
 * Introduction for the core team – Who are these people?
 * Upcoming Master merge
 * General working model - how to contribute and what to contribute
