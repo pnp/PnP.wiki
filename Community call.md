@@ -2,9 +2,14 @@ We start having monthly community call starting from mid-September 2014. Here's 
 
 Times are in Central Europe (CET) and in Pacific Standard Time (PST).
  
-* October - Tuesday 14th at 5 PM CET / 8 AM PST - Conference ID: 3152784 - Lync link - https://join.microsoft.com/meet/vesaj/49F5R94Z
-* November - Tuesday 11th at 5 PM CET / 8 AM PST - Conference ID: 216839907 - Lync link - https://join.microsoft.com/meet/vesaj/HR7KPNMP
-* December - Tuesday 16th at 5 PM CET / 8 AM PST - Conference ID: 39382896 - Lync link - https://join.microsoft.com/meet/vesaj/5V3HB9SP
+* October - Tuesday 14th at 5 PM CET / 8 AM PST - Conference ID: 3152784 
+Lync link - https://join.microsoft.com/meet/vesaj/49F5R94Z
+
+* November - Tuesday 11th at 5 PM CET / 8 AM PST - Conference ID: 216839907 
+Lync link - https://join.microsoft.com/meet/vesaj/HR7KPNMP
+
+* December - Tuesday 16th at 5 PM CET / 8 AM PST - Conference ID: 39382896
+Lync link - https://join.microsoft.com/meet/vesaj/5V3HB9SP
 
 Check the suitable phone number for your from here: [https://join.microsoft.com/dialin](https://join.microsoft.com/dialin)
 
