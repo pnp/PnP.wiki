@@ -5,7 +5,7 @@ Here's a short list of the key changes with the master branch merge on September
 * New capabilities to core component
 * New Samples - Detailed list below
 * Initial [reusable PowerPoint presentations](https://github.com/OfficeDev/PnP/tree/master/Documentation) (draft)
-* Conversion of the solution documentation to MD format - check for example [this one](https://github.com/OfficeDev/PnP/tree/master/Samples/Branding.ClientSideRendering) as an example
+* Conversion of the solution documentation to MD format - [This one](https://github.com/OfficeDev/PnP/tree/master/Samples/Branding.ClientSideRendering) is good example
 
 ## New Samples
 * [Core.JavaScriptInjectionJSOM](https://github.com/OfficeDev/PnP/tree/master/Samples/Core.JavaScriptInjectionJSOM)
