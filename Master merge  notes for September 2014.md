@@ -22,12 +22,12 @@ Here's some statistics from the PnP repository. It's great to see for example ho
 
 ### Contributions
 
-![](http://i.imgur.com/zNFF79o.png)
+![](http://i.imgur.com/LI7pkUj.png)
 
 ### Traffic
 
-![](http://i.imgur.com/svbjeYI.png)
+![](http://i.imgur.com/hZle6lE.png)
 
 ### Punch Card
 
-![](http://i.imgur.com/m2dqPZT.png)
+![](http://i.imgur.com/ETtEwsb.png)
