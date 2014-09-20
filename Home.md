@@ -18,7 +18,7 @@ You can find additional details on the Office 365 Developer Patterns and Practic
 **Monthly merge read me files**
 * [Read me notes for monthly merges](https://github.com/OfficeDev/PnP/wiki/Master-Merge-Monthly-Releases)
 
-_Notice_ that each of the samples and solutions has an accompanying read me file that outlines the info you need to know about the sample to get it set up and running. This is either in word or in markdown format, depending if the conversion to markdown has already happened.
+_Notice_ that each of the samples and solutions has an accompanying read me file that outlines the info you need to know about the sample to get it set up and running.
 
 If you have any questions for the PnP core team members, please use the [Office 365 Developer Patterns and Practices Yammer Group](https://www.yammer.com/itpronetwork/#/threads/inGroup?type=in_group&feedId=4597220).
 
