@@ -65,6 +65,27 @@ At this point the branch is merged into your dev branch and you can again remove
 git remote rm contributor
 ```
 
+#### Note: testing into separate branch per pull request ####
+Depending on the change it might be better to test the change first in a separate branch. If so then please follow below instructions to merge the contributors changes:
+
+```
+git checkout -b pr<pr number> dev
+git merge contributor/<branch name>
+```
+
+
+
+Now you're switched to a pr branch (e.g. pr162) that was branched of dev and contains the contributors changes. Once you've tested you'll need to switch to the dev branch, merge your changes back to the dev branch and delete the pr branch:
+
+```
+git checkout dev
+git merge pr<pr number>
+git branch -d pr<pr number>
+```
+
+Below console output shows the complete process:
+
+![](http://i.imgur.com/exWYBTB.png)
 
 ### Dealing with merge conflicts ###
 todo
