@@ -47,10 +47,6 @@ Here’s also Microsoft people who have been closely involved on the PnP work du
 * Steve Walker (Microsoft) - [@sharepointing](https://twitter.com/sharepointing)
 * Vesa Juvonen (Microsoft) - [@vesajuvonen](https://twitter.com/vesajuvonen)
 
-# Previous releases #
-To learn more about the previous monthly:
-* [September monthly update](https://github.com/OfficeDev/PnP/wiki/Monthly-Update---2014-September)
-
 # Latest statistics
 Here's some statistics from the PnP repository. It's great to see for example how our punch card looks like, since it proofs that this is truly a global effort with contributions 24/7.
 
