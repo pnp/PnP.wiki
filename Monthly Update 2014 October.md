@@ -29,7 +29,7 @@ Here’s the list of most activate contributors (in alphabetical order) during t
 * Andrei Markeev
 * Bruce Albany 
 * Erwin Van Hunen (Knowit AB) - [@erwinvanhunen](https://twitter.com/erwinvanhunen)
-* Henrik Gustafsson (Happy Solutions AB)
+* Henrik Gustafsson (Happy Solutions AB) - [@SharePointHenke](https://twitter.com/SharePointHenke)
 * Sly Gryphon (Readify) - [sgryphon](https://twitter.com/sgryphon)
 * Stijn Neirinckx
 
