@@ -6,13 +6,13 @@ Be sure to also check the latest discussions from the [Office 365 Patterns and P
 
 * [PnP Core](https://github.com/OfficeDev/PnP/tree/master/OfficeDevPnP.Core): lots of refactoring done to improve code quality and completeness
 * [PnP Core](https://github.com/OfficeDev/PnP/tree/master/OfficeDevPnP.Core): default value handling has been added
-* [PnP Core](https://github.com/OfficeDev/PnP/tree/master/OfficeDevPnP.Core): Termset import using OOB termset export file format is now available
+* [PnP Core](https://github.com/OfficeDev/PnP/tree/master/OfficeDevPnP.Core): Term set import using OOB term set export file format is now available
 * [PnP Core](https://github.com/OfficeDev/PnP/tree/master/OfficeDevPnP.Core): Support for working with publishing pages is foreseen
 * [PnP Core](https://github.com/OfficeDev/PnP/tree/master/OfficeDevPnP.Core): Additional unit tests, we're now at 104 unit tests
 * [PnP Core](https://github.com/OfficeDev/PnP/tree/master/OfficeDevPnP.Core): Support to create ClientContext using username + password against a SAML secured IDP
 * [PnP Core](https://github.com/OfficeDev/PnP/tree/master/OfficeDevPnP.Core): V15 support for the core library
 * [PnP Core](https://github.com/OfficeDev/PnP/tree/master/OfficeDevPnP.Core): supporting classes to make using WebAPI 2 services very easy
-* New sample **[Core.JavaScriptInjection.WeekNumbers](https://github.com/OfficeDev/PnP/tree/master/Samples/Core.JavaScriptInjection.WeekNumbers)** showing JavaScript injection to add weeknumbers to a calendar
+* New sample **[Core.JavaScriptInjection.WeekNumbers](https://github.com/OfficeDev/PnP/tree/master/Samples/Core.JavaScriptInjection.WeekNumbers)** showing JavaScript injection to add week numbers to a calendar
 * New sample **[Core.RibbonCommands](https://github.com/OfficeDev/PnP/tree/master/Samples/Core.RibbonCommands)** shows how to add a custom ribbon
 * New sample **[Workflow.AssociateToHostWeb](https://github.com/OfficeDev/PnP/tree/master/Samples/Workflow.AssociateToHostWeb)** shows how one can associate an app workflow to a host web list
 * New sample **[OD4B.NavLinksInjection](https://github.com/OfficeDev/PnP/tree/master/Samples/OD4B.NavLinksInjection)** shows a second level navigation that's injected using JavaScript
@@ -20,8 +20,8 @@ Be sure to also check the latest discussions from the [Office 365 Patterns and P
 * Extended sample **[Branding.ClientSideRendering](https://github.com/OfficeDev/PnP/tree/master/Samples/Branding.ClientSideRendering)** to include a dependent fields demo
 * New scenario **[Core.Services.Authenticate](https://github.com/OfficeDev/PnP/tree/master/Scenarios/Core.Services.Authenticate)** that shows how the new WebAPI features from PnP core can be used
 * Extended solution **[PowerShell.Commands](https://github.com/OfficeDev/PnP/tree/master/Solutions/PowerShell.Commands)** with v15 support
-* Miscellanious: folder **[Binaries](https://github.com/OfficeDev/PnP/tree/master/Binaries)** has been added to facilitate easy use some binaries without building them
-* Miscellanious: folder **[Reference Material](https://github.com/OfficeDev/PnP/tree/master/Reference%20Material)** contains a reference FTC solution that's being used to develop and test the FTC-to-App conversion
+* Miscellaneous: folder **[Binaries](https://github.com/OfficeDev/PnP/tree/master/Binaries)** has been added to facilitate easy use some binaries without building them
+* Miscellaneous: folder **[Reference Material](https://github.com/OfficeDev/PnP/tree/master/Reference%20Material)** contains a reference FTC solution that's being used to develop and test the FTC-to-App conversion
 
 ## Key contributors during October 2014
 Here’s the list of most activate contributors (in alphabetical order) during the months September and October. We are looking forward to continue working with such a talent and hope to get more additional people involved on this joint effort o help the community in the transition towards Office 365 and SharePoint app model techniques.
