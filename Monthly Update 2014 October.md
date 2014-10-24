@@ -33,7 +33,7 @@ Here’s the list of most activate contributors (in alphabetical order) during t
 * Sly Gryphon (Readify) - [sgryphon](https://twitter.com/sgryphon)
 * Stijn Neirinckx
 
-Here’s also Microsoft people who have been closely involved on the PnP work during last month.
+Here’s the list of Microsoft people who have been closely involved on the PnP work during last month.
 
 * Bert Jansen (Microsoft) 
 * Brian Michely (Microsoft) - [@brianmichely](https://twitter.com/brianmichely)
