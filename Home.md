@@ -15,8 +15,8 @@ You can find additional details on the Office 365 Developer Patterns and Practic
 * [Introduction to the core component](https://github.com/OfficeDev/PnP/tree/master/OfficeDevPnP.Core)
 * [Channel9 videos for the most important samples and scenarios](https://github.com/OfficeDev/PnP/wiki/Channel-9-videos-for-PnP-samples)
 
-**Monthly merge read me files**
-* [Read me notes for monthly merges](https://github.com/OfficeDev/PnP/wiki/Master-Merge-Monthly-Releases)
+**Monthly release notes - archive
+* [Old monthly announcements](https://github.com/OfficeDev/PnP/wiki/Master-Merge-Monthly-Releases)
 
 _Notice_ that each of the samples and solutions has an accompanying read me file that outlines the info you need to know about the sample to get it set up and running.
 
