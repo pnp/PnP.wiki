@@ -41,6 +41,7 @@ Here’s also the internal people who have been closely involved on the PnP work
 * Frank Marasco (Microsoft) - [@frank_marasco](https://twitter.com/frank_marasco)
 * Jeremy Thake (Microsoft) - [@jthake](https://twitter.com/jthake)
 * Johan Skårman (Microsoft)
+* Pete Filicetti (Microsoft)
 * Richard diZerega (Microsoft) - [@richdizz](https://twitter.com/richdizz)
 * Suman Chakrabarti (Microsoft) - [@sumanch](https://twitter.com/sumanch)
 * Steve Walker (Microsoft) - [@sharepointing](https://twitter.com/sharepointing)
