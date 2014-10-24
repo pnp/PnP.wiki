@@ -4,14 +4,14 @@ Be sure to also check the latest discussions from the [Office 365 Patterns and P
 
 ## Latest changes
 
-* [PnP Core](https://github.com/OfficeDev/PnP/tree/master/OfficeDevPnP.Core): lots of refactoring done to improve code quality and completeness
-* [PnP Core](https://github.com/OfficeDev/PnP/tree/master/OfficeDevPnP.Core): default value handling has been added
+* [PnP Core](https://github.com/OfficeDev/PnP/tree/master/OfficeDevPnP.Core): Lots of refactoring done to improve code quality and completeness
+* [PnP Core](https://github.com/OfficeDev/PnP/tree/master/OfficeDevPnP.Core): Default value handling has been added
 * [PnP Core](https://github.com/OfficeDev/PnP/tree/master/OfficeDevPnP.Core): Term set import using OOB term set export file format is now available
 * [PnP Core](https://github.com/OfficeDev/PnP/tree/master/OfficeDevPnP.Core): Support for working with publishing pages is foreseen
 * [PnP Core](https://github.com/OfficeDev/PnP/tree/master/OfficeDevPnP.Core): Additional unit tests, we're now at 104 unit tests
 * [PnP Core](https://github.com/OfficeDev/PnP/tree/master/OfficeDevPnP.Core): Support to create ClientContext using username + password against a SAML secured IDP
 * [PnP Core](https://github.com/OfficeDev/PnP/tree/master/OfficeDevPnP.Core): V15 support for the core library
-* [PnP Core](https://github.com/OfficeDev/PnP/tree/master/OfficeDevPnP.Core): supporting classes to make using WebAPI 2 services very easy
+* [PnP Core](https://github.com/OfficeDev/PnP/tree/master/OfficeDevPnP.Core): Supporting classes to make using WebAPI 2 services very easy
 * New sample **[Core.JavaScriptInjection.WeekNumbers](https://github.com/OfficeDev/PnP/tree/master/Samples/Core.JavaScriptInjection.WeekNumbers)** showing JavaScript injection to add week numbers to a calendar
 * New sample **[Core.RibbonCommands](https://github.com/OfficeDev/PnP/tree/master/Samples/Core.RibbonCommands)** shows how to add a custom ribbon
 * New sample **[Workflow.AssociateToHostWeb](https://github.com/OfficeDev/PnP/tree/master/Samples/Workflow.AssociateToHostWeb)** shows how one can associate an app workflow to a host web list
