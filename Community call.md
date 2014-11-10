@@ -5,7 +5,7 @@ Times are in Central Europe (CET) and in Pacific Standard Time (PST).
 * November - Tuesday 11th at 5 PM CET / 8 AM PST - Conference ID: 216839907 
 Lync link - https://join.microsoft.com/meet/vesaj/HR7KPNMP
 
-Agenda: Latest statistics, New contributions, NuGet Package release, Documentation updates, latest on new starter kits, next month plans. 
+Agenda: Latest statistics, New contributions, user profile property edit notes, NuGet Package release, Documentation updates, latest on new starter kits, next month plans. 
 
 ---
 
