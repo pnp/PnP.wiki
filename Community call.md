@@ -27,5 +27,7 @@ Presentation used in [October call](https://github.com/OfficeDev/PnP/blob/dev/Do
 Presentation used in [September call](https://github.com/OfficeDev/PnP/blob/dev/Documentation/Community%20Calls/PnP%20Community%20Call%20-%20September%202014.pptx?raw=true) is available from the GitHub repo.
 
 
+---
+
 Discussion continues in the [PnP Yammer group](http://aka.ms/OfficeDevPnPYammer).
 
