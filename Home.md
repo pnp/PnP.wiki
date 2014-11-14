@@ -5,7 +5,7 @@ You can find additional details on the Office 365 Developer Patterns and Practic
 ![](https://camo.githubusercontent.com/a732087ed949b0f2f84f5f02b8c79f1a9dd96f65/687474703a2f2f692e696d6775722e636f6d2f6c3031686876452e706e67)
 
 **General information**
-* [Latest monthly announcement - October 2014](https://github.com/OfficeDev/PnP/wiki/Monthly-Update-2014-October) **!!**
+* [Latest monthly announcement - November 2014](https://github.com/OfficeDev/PnP/wiki/Monthly-Update-2014-November) **!!**
 * [Structure and approach with PnP program](https://github.com/OfficeDev/PnP/wiki/Structure-and-high-level-working-model)
 * [How do I run the Office 365 Developer Patterns and Practices against SharePoint 2013 On-Premises?](https://github.com/OfficeDev/PnP/wiki/How-do-I-run-the-Office-365-Developer-Patterns-and-Practices-against-SharePoint-2013-On-Premises)
 * [How do I contribute or get started?](https://github.com/OfficeDev/PnP/wiki/contributing-to-Office-365-developer-patterns-and-practices)
