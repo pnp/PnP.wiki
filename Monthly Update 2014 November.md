@@ -25,7 +25,7 @@ Here’s the list of most activate contributors (in alphabetical order) during t
 * Eric Skaggs (http://www.skaggej.com)
 * Erwin Van Hunen (Knowit AB) - [@erwinvanhunen](https://twitter.com/erwinvanhunen)
 * Henrik Gustafsson (Happy Solutions AB) - [@SharePointHenke](https://twitter.com/SharePointHenke)
-* Luis Valencia
+* Luis Valencia (http://www.luisevalencia.com)
 * Paolo Pialorsi (PiaSys.com)
 * Patrik Björklund (Alloc IT) - [@pbjorklund](https://twitter.com/pbjorklund)
 * Sly Gryphon (Readify) - [sgryphon](https://twitter.com/sgryphon)
