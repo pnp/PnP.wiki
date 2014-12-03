@@ -18,4 +18,21 @@ Final result will be that the connection error is gone and your developer site m
 
 ![](http://i.imgur.com/Mdr98ex.png)
 
+## What about SharePointOnlineCredentials class in on-premises? ##
+Some of the samples make use of the SharePointOnlineCredentials class to create a valid clientcontext object. This class however does not work in SharePoint on-premises and as such you need to revert to another approach which essentially comes down to providing a NetworkCredential class as is shown below.
 
+```C#
+ClientContext clientContext = new ClientContext(siteUrl); 
+clientContext.Credentials = new System.Net.NetworkCredential(user, password, domain);
+```
+
+If you're using the PnP core library via either NuGet of via the code that you've pulled down you can also make use of the [AuthenticationManager](https://github.com/OfficeDev/PnP/blob/dev/OfficeDevPnP.Core/OfficeDevPnP.Core/AuthenticationManager.cs) class that has the following methods to create a valid clientcontext:
+
+```C#
+public ClientContext GetSharePointOnlineAuthenticatedContextTenant(string siteUrl, string tenantUser, string tenantUserPassword)
+public ClientContext GetAppOnlyAuthenticatedContext(string siteUrl, string realm, string appId, string appSecret)
+public ClientContext GetNetworkCredentialAuthenticatedContext(string siteUrl, string user, string password, string domain)
+public ClientContext GetADFSUserNameMixedAuthenticatedContext(string siteUrl, string user, string password, string domain, string sts, string idpId)
+```
+
+From above list GetAppOnlyAuthenticatedContext, GetNetworkCredentialAuthenticatedContext and [GetADFSUserNameMixedAuthenticatedContext](https://github.com/OfficeDev/PnP/blob/dev/OfficeDevPnP.Core/SAML%20authentication.md) work perfectly fine against on-premises.
