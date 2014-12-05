@@ -2,7 +2,7 @@ Office 365 Developer Patterns and Practices project was announced on end of July
 
 We will also Cover the details on the latest release during our [December community call](https://github.com/OfficeDev/PnP/wiki/Community-call) on Tuesday 16th of December. If you are intrested on seeing some of the new samples live and hear about the future, join on that call.
 
-Be sure to also check and join the latest discussions from the [Office 365 Patterns and Practices Yammer group](http://aka.ms/OfficeDevPnPYammer) at [http://aka.ms/OfficeDevPnPYammer](http://aka.ms/OfficeDevPnPYammer).
+If you have any questions, comments or feedback, please the latest discussions from the [Office 365 Patterns and Practices Yammer group](http://aka.ms/OfficeDevPnPYammer) at [http://aka.ms/OfficeDevPnPYammer](http://aka.ms/OfficeDevPnPYammer). We have already more than 1300 other members in this group with lively discussion on different app model practices.
 
 Both [PnP Core Nuget packages](https://www.nuget.org/packages?q=officedevpnp) (cloud and on-prem) have been also updated accordingly.
 
