@@ -16,12 +16,13 @@ Be sure to also check the latest discussions from the [Office 365 Patterns and P
 ## Key contributors for the December 2014 release
 Here’s the list of most activate contributors (in alphabetical order) during the month November. We are looking forward to continue working with such a talent and hope to get more additional people involved on this joint effort to help the community in the transition towards Office 365 and SharePoint app model techniques.
 
+* Dan Budimir
 * Erwin Van Hunen (Knowit AB) - [@erwinvanhunen](https://twitter.com/erwinvanhunen)
 * Henrik Gustafsson (Happy Solutions AB) - [@SharePointHenke](https://twitter.com/SharePointHenke)
-* Mark Wilson
-* Massimo Prota
-* Paolo Pialorsi (PiaSys.com)
-* Vardhaman Deshpande (Content and Code) - [vrdmn](https://twitter.com/vrdmn)
+* Mark Wilson - [@PlanetWilson](https://twitter.com/PlanetWilson)
+* Massimo Prota - [@massimoprota](https://twitter.com/massimoprota)
+* Paolo Pialorsi (PiaSys.com) - [@PaoloPia](https://twitter/paolopia) 
+* Vardhaman Deshpande (Content and Code) - [@vrdmn](https://twitter.com/vrdmn)
 * Zane Rahui
 
 Here’s the list of Microsoft people who have been closely involved on the PnP work during last month.
