@@ -11,6 +11,7 @@ Lync link - https://join.microsoft.com/meet/vesaj/5V3HB9SP
 
 * January - June 2015. 2nd Tuesday of each month at 5 PM CET / 8 AM PST - Conference ID: 2611083
 Lync link - https://join.microsoft.com/meet/vesaj/M4L6QF05
+[ICS Download](https://github.com/OfficeDev/PnP/tree/dev/Documentation/Community%20Calls)
 
 Check the suitable phone number for your from here: [https://join.microsoft.com/dialin](https://join.microsoft.com/dialin)
 
