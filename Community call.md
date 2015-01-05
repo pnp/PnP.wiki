@@ -1,13 +1,10 @@
-We start having monthly community call starting from mid-September 2014. Here's the schedules for the calls. Due the challenge of the time zones, we can't really find a suitable time which would suite for all, so this is trying to be a best possible compromise. If there is high demand for these calls, we will start organizing calls separately for APAC/EMEA and for US time zones.
+We started having monthly community call starting from mid-September 2014. Due the challenge of the time zones, we can't really find a suitable time which would suite for all, so this is trying to be a best possible compromise. If there is high demand for these calls, we will start organizing calls separately for APAC/EMEA and for US time zones.
 
-Starting from December 2014, we will also start recording these calls for enabling checking what was covered even though you might have missed the actual call.
+Starting from January 2015, we will also start recording these calls for enabling checking what was covered even though you might have missed the actual call.
 
 Times are in Central Europe (CET) and in Pacific Standard Time (PST).
 
 ---
-
-* December - Tuesday 16th at 5 PM CET / 8 AM PST - Conference ID: 39382896
-Lync link - https://join.microsoft.com/meet/vesaj/5V3HB9SP
 
 * January - June 2015. 2nd Tuesday of each month at 5 PM CET / 8 AM PST - Conference ID: 2611083
 Lync link - https://join.microsoft.com/meet/vesaj/M4L6QF05
@@ -16,6 +13,11 @@ Lync link - https://join.microsoft.com/meet/vesaj/M4L6QF05
 Check the suitable phone number for your from here: [https://join.microsoft.com/dialin](https://join.microsoft.com/dialin)
 
 ---
+## December 2014 () material
+Presentation used in [December call](https://github.com/OfficeDev/PnP/blob/master/Documentation/Community%20Calls/PnP%20Community%20Call%20-%20December%202014.pptx?raw=true) is available from the GitHub repo.
+
+Good discussions and we agreed that with next calls we will start doing more demos on the new improvements, so that people can actually see live what has been changed and how it can benefit them.
+
 ## November 2014 (11th) Notes and material
 * Good participation rate and fair amount of questions, suggestions and feedback
 
