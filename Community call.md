@@ -1,6 +1,6 @@
 We started having monthly community call starting from mid-September 2014. Due the challenge of the time zones, we can't really find a suitable time which would suite for all, so this is trying to be a best possible compromise. If there is high demand for these calls, we will start organizing calls separately for APAC/EMEA and for US time zones.
 
-Starting from January 2015, we will also start recording these calls for enabling checking what was covered even though you might have missed the actual call.
+Starting from December 2014, we will also started recording these calls for enabling checking what was covered even though you might have missed the actual call. Check the Office 365 Developer Patterns and Practice [Channel 9 section](http://channel9.msdn.com/blogs/OfficeDevPnP) for the recordings.
 
 Times are in Central Europe (CET) and in Pacific Standard Time (PST).
 
