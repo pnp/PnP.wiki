@@ -9,3 +9,7 @@ If you're a member of the Office 365 Developer Patterns and Practices **core tea
 
 Thanks for spending your time and energy to further enhance this project!
 
+# Contribution guidance for the code and articles 
+
+* Do not use emoticons in the code or articles
+
