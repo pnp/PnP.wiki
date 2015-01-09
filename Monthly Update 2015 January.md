@@ -39,7 +39,7 @@ Both [PnP Core Nuget packages](https://www.nuget.org/packages?q=officedevpnp) (c
 Here’s the list of most activate contributors (in alphabetical order) during the month December. We are looking forward to continue working with such a talent and hope to get more additional people involved on this joint effort to help the community in the transition towards Office 365 and SharePoint app model techniques.
 
 **Thank you for your assistance and contributions from the behalf of the community. You are making a difference!**
-* Andew Connell - [@andrewconnell](https://twitter.com/andrewconnell)
+* Andrew Connell - [@andrewconnell](https://twitter.com/andrewconnell)
 * Erwin Van Hunen (Knowit AB) - [@erwinvanhunen](https://twitter.com/erwinvanhunen)
 * Marc Grabow
 * Mark Wilson - [@PlanetWilson](https://twitter.com/PlanetWilson)
