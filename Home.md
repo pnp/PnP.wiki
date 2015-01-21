@@ -12,6 +12,7 @@ You can find additional details on the Office 365 Developer Patterns and Practic
 * [Roadmap](https://github.com/OfficeDev/PnP/wiki/Roadmap)
 * [Unit testing pattern for core component](https://github.com/OfficeDev/PnP/wiki/Unit-testing-for-Core-Component)
 * [Monthly community call schedule and connection details](https://github.com/OfficeDev/PnP/wiki/Community-call)
+* [Meet the PnP team](https://github.com/OfficeDev/PnP/wiki/Meet-the-PnP-team)
 
 **Information on provided patterns and practices**
 * [Introduction to the core component](https://github.com/OfficeDev/PnP/tree/master/OfficeDevPnP.Core)
