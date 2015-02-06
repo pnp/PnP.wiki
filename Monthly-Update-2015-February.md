@@ -5,7 +5,7 @@ We will also cover the details of the latest release during our [February commun
 If you have any questions, comments or feedback, please participate in our discussions in the [Office 365 Patterns and Practices Yammer group](http://aka.ms/OfficeDevPnPYammer) at [http://aka.ms/OfficeDevPnPYammer](http://aka.ms/OfficeDevPnPYammer). We already have more than 1700 members in this group with lively discussions on different app model related topics.
 
 # Important! #
-This is the last version holding the obsolete methods. Next release will be the March one in which we go to version 1.0 and will remove all the obsolete methods.
+This is the last version holding the obsolete methods for PnP Core component. Next release will be the March one in which we go to version 1.0 and will remove all the obsolete methods from the PnP Core component.
 
 
 ## Latest changes
