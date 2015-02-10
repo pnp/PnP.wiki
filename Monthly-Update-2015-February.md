@@ -32,7 +32,7 @@ This is the last version holding the obsolete methods for PnP Core component. Ne
 * Updated sample **[Provisioning.SubSiteCreationApp](https://github.com/OfficeDev/PnP/tree/master/Samples/Provisioning.SubSiteCreationApp)** now does applies a custom theme and logo as part of the sub site provisioning
 * Updated sample **[Branding.ApplyBranding](https://github.com/OfficeDev/PnP/tree/master/Samples/Branding.ApplyBranding)** now supports activation and deactivation of branding
 * Updated component **[Core.TaxonomyPicker](https://github.com/OfficeDev/PnP/tree/master/Components/Core.TaxonomyPicker)** has improved CSS
-* **New** solution **[Governance.ContentTypeEnforceRetention](https://github.com/OfficeDev/PnP/tree/master/Solutions/Governance.ContentTypeEnforceRetention)** shows ...
+* **New** solution **[Governance.ContentTypeEnforceRetention](https://github.com/OfficeDev/PnP/tree/master/Solutions/Governance.ContentTypeEnforceRetention)** shows a console application designed to run periodically as a scheduled task or Azure WebJob. It will crawl all items in given site collections and find old items by last modified date on which you then can perform an action (e.g. archive old items, start a workflow,...)
 * **New** solution **[Governance.SiteUsageReport](https://github.com/OfficeDev/PnP/tree/master/Solutions/Governance.SiteUsageReport)** is a background task that gets data for all site collections in a tenant and sends an email with key statistics like used storage quota, the last content modification date, the count of the webs
 * Updated solution **[PowerShell.Commands](https://github.com/OfficeDev/PnP/tree/master/Solutions/PowerShell.Commands)**with additional commands and various other updates. See the [changelog](https://github.com/OfficeDev/PnP/blob/master/Solutions/PowerShell.Commands/changelog.md) of the PowerShell solution for more details
 * **New** **[Content Pack](https://github.com/OfficeDev/PnP/blob/master/Documentation/SharePoint2013andSharePointOnlineSolutionPacks.zip)** that now contains localization and user profile solutions and guidance
@@ -52,11 +52,13 @@ Following articles have been added:
  * **New**: How to deploy Office 365 API samples to Microsoft Azure
  * **New**: Overview of the new capabilities added per CSOM release
  * **New**: The guidance of the ECM content pack has been created as articles
+ * **New**: Getting Started with azure WebJobs ("timer jobs") for your Office 365 Sites
 
 ## Key contributors for the February 2015 release
 Here’s the list of most activate contributors (in alphabetical order) during the month December. We are looking forward to continue working with such a talent and hope to get more additional people involved on this joint effort to help the community in the transition towards Office 365 and SharePoint app model techniques.
 
 **Thank you for your assistance and contributions from the behalf of the community. You are making a difference!**
+* Andrew Connell - [@andrewconnell](https://twitter.com/andrewconnell)
 * Eric Skaggs (http://www.catapultsystems.com) - [@skaggej](https://twitter.com/skaggej)
 * Erwin van Hunen (Knowit AB) - [@erwinvanhunen](https://twitter.com/erwinvanhunen)
 * Gavin Barron - [@gavinbarron](https://twitter.com/gavinbarron)
@@ -65,6 +67,7 @@ Here’s the list of most activate contributors (in alphabetical order) during t
 * Patrik Björklund (Alloc IT) - [@pbjorklund](https://twitter.com/pbjorklund)
 * Robert Skyttberg (@NetRelations) - [@robertskyttberg](https://twitter.com/robertskyttberg)
 * Radi Atanassov (OneBit Software) - [@RadiAtanassov](https://twitter.com/RadiAtanassov)
+* Tobias Zimmergren (Tozit AB) - [@zimmergren](http://twitter.com/zimmergren)
 * Torsten Schuster 
 * Vardhaman Deshpande (Content and Code) - [@vrdmn](https://twitter.com/vrdmn)
 
