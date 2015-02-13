@@ -13,15 +13,21 @@ Lync link - https://join.microsoft.com/meet/vesaj/M4L6QF05
 Check the suitable phone number for your from here: [https://join.microsoft.com/dialin](https://join.microsoft.com/dialin)
 
 ---
+## February 2015 (10th) notes and material
+Recording of the call is available from the [PnP Channel 9 section](http://channel9.msdn.com/blogs/OfficeDevPnP/Office-365-Developer-Patterns-and-Practices-February-2015-Community-Call) and [presentation](https://github.com/OfficeDev/PnP/blob/dev/Documentation/Community%20Calls/PnP%20Community%20Call%20-%202015%20February.pptx?raw=true) is available from the GitHub repo.
+
+## January 2015 (13th) notes and material
+Recording of the call is available from the [PnP Channel 9 section](http://channel9.msdn.com/blogs/OfficeDevPnP/Office-365-Developer-Patterns-and-Practices-January-2015-Community-Call) and [presentation](https://github.com/OfficeDev/PnP/blob/master/Documentation/Community%20Calls/PnP%20Community%20Call%20-%202015%20January.pptx?raw=true) is available from the GitHub repo.
+
 ## December 2014 (16th) notes and material
 Recording of the call is available from the [PnP Channel 9 section](http://channel9.msdn.com/blogs/OfficeDevPnP/OfficeDevPnP-Dec-2014-CC) and [presentation](https://github.com/OfficeDev/PnP/blob/master/Documentation/Community%20Calls/PnP%20Community%20Call%20-%20December%202014.pptx?raw=true) is available from the GitHub repo.
 
-Good discussions and we agreed that with next calls we will start doing more demos on the new improvements, so that people can actually see live what has been changed and how it can benefit them.
+* Good discussions and we agreed that with next calls we will start doing more demos on the new improvements, so that people can actually see live what has been changed and how it can benefit them.
 
 ## November 2014 (11th) Notes and material
-* Good participation rate and fair amount of questions, suggestions and feedback
-
 Presentation used in [November call](https://github.com/OfficeDev/PnP/blob/dev/Documentation/Community%20Calls/PnP%20Community%20Call%20-%20November%202014.pptx?raw=true) is available from the GitHub repo.
+
+* Good participation rate and fair amount of questions, suggestions and feedback
 
 ## October 2014 (14th) - Notes and material 
 Presentation used in [October call](https://github.com/OfficeDev/PnP/blob/dev/Documentation/Community%20Calls/PnP%20Community%20Call%20-%20October%202014.pptx?raw=true) is available from the GitHub repo.
