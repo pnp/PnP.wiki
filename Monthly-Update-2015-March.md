@@ -45,7 +45,7 @@ As announced in previous community calls this version is cleaned from obsolete m
 * **New** solution **[Core.TimerJobs.Samples](https://github.com/OfficeDev/PnP/tree/dev/Solutions/Core.TimerJobs.Samples)** shows how you can use the PnP Core timer job framework to create your own timer jobs. 10 different timer job samples will explain you the ins and outs of the PnP Core timer job framework
 * Updated solution **[PowerShell.Commands](https://github.com/OfficeDev/PnP/tree/master/Solutions/PowerShell.Commands)** with **additional commands and various other updates**. See the [changelog](https://github.com/OfficeDev/PnP/blob/master/Solutions/PowerShell.Commands/changelog.md) of the PowerShell solution for more details. Next to that the **individual commands now have documentation in the [MD format](https://github.com/OfficeDev/PnP/tree/dev/Solutions/PowerShell.Commands/Documentation)**.
 * All solutions and scenarios have been checked for obsolete PnP Core method usage and have been fixed when applicable
-* Updated the **[v15 CSOM assemblies](https://github.com/OfficeDev/PnP/tree/dev/Assemblies/15)** with the February CU updates* **New** **[Content Pack](https://github.com/OfficeDev/PnP/blob/master/Documentation/SharePoint2013andSharePointOnlineSolutionPacks.zip)** that now contains localization and user profile solutions and guidance
+* Updated the **[v15 CSOM assemblies](https://github.com/OfficeDev/PnP/tree/dev/Assemblies/15)** with the February CU updates 
 * Updated **[February community call](https://github.com/OfficeDev/PnP/tree/master/Documentation/Community%20Calls)** presentation with latest version
 * New **[Community Information](https://github.com/OfficeDev/PnP/tree/dev/Documentation/Community%20Information)** folder for PnP community presentations 
 
@@ -94,7 +94,7 @@ Here's some statistics from the PnP repository. It's great to see for example ho
 
 ### Contributions
 
-[pic]
+![](http://i.imgur.com/d2sYez9.png)
 
 ### Traffic
 
@@ -102,6 +102,6 @@ Here's some statistics from the PnP repository. It's great to see for example ho
 
 ### Punch Card
 
-[pic]
+![](http://i.imgur.com/Heic3og.png)
 
 See [About Repository Graphs](https://help.github.com/articles/about-repository-graphs/) for more details on above statistics.
