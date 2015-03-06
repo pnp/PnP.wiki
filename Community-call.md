@@ -6,9 +6,10 @@ Times are in Central Europe (CET) and in Pacific Standard Time (PST).
 
 ---
 
-* March - June 2015. 2nd Tuesday of each month at 5 PM CET / 8 AM PST - Conference ID: 2611083
+* March - June 2015. 2nd Tuesday of each month at 5 PM CET / 8 or 9 AM PST - Conference ID: 2611083
 Lync link - https://join.microsoft.com/meet/vesaj/M4L6QF05
 [ICS Download](https://github.com/OfficeDev/PnP/tree/dev/Documentation/Community%20Calls)
+- **Notice** that the 10th of March call is on 9 AM PST due time zone change differences between US and Europe
 
 Check the suitable phone number for your from here: [https://join.microsoft.com/dialin](https://join.microsoft.com/dialin)
 
