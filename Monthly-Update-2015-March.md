@@ -5,7 +5,7 @@ We will also cover the details of the latest release during our [March community
 If you have any questions, comments or feedback, please participate in our discussions in the [Office 365 Patterns and Practices Yammer group](http://aka.ms/OfficeDevPnPYammer) at [http://aka.ms/OfficeDevPnPYammer](http://aka.ms/OfficeDevPnPYammer). We already have close to 2000 members in this group with lively discussions on different app model related topics.
 
 # Important! #
-This package contains :tada: v1.0 version of PnP core component :birthday: 
+This package contains :tada: v1.0 version of the PnP core component :birthday: 
 
 As announced in previous community calls this version is cleaned from obsolete methods.
 
