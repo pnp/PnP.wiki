@@ -5,73 +5,71 @@ We will also cover the details of the latest release during our [March community
 If you have any questions, comments or feedback, please participate in our discussions in the [Office 365 Patterns and Practices Yammer group](http://aka.ms/OfficeDevPnPYammer) at [http://aka.ms/OfficeDevPnPYammer](http://aka.ms/OfficeDevPnPYammer). We already have close to 2000 members in this group with lively discussions on different app model related topics.
 
 # Important! #
-This package contains v1.0 version of PnP core component which is cleaned from obsolete methods.
+This package contains :tada: v1.0 version of PnP core component :birthday: 
+
+As announced in previous community calls this version is cleaned from obsolete methods.
 
 
 ## Latest changes
 ### PnP ###
 * **[PnP Core](https://github.com/OfficeDev/PnP/tree/master/OfficeDevPnP.Core)**: Lots of re-factoring done to improve code quality and completeness:
-    * Throttling support added across PnP Core library via the `ExecuteQueryRetry` extension method
-    * All non SharePoint specific extensions are marked as obsolete and will be dropped when we go to v1.0 during the March 2015 update
-    * Cleanup of usings, comments, ...
-    * List permission setting support added
-    * Use `XDocument` instead of `XmlDocument`
-    * Improved taxonomy import and export routines
-    * Language agnostic retrieval of page library
-    * Added `CredentialManager` utility class
-    * Custom actions extensions can now also be used on the `Site` object (next to the `Web` object)
+    * **[Timer job engine](https://github.com/OfficeDev/PnP/tree/dev/OfficeDevPnP.Core/OfficeDevPnP.Core/Framework/TimerJobs)** is part of the PnP Core. Extensive documentation can be found [here](https://github.com/OfficeDev/PnP/blob/dev/OfficeDevPnP.Core/TimerJob%20Framework.md)
+    * Updated logging implementation...based on `Trace` class
+    * Search extensions that support configuring the search center and importing/exporting search settings
+    * Support for setting variations settings and for creating variation labels
+    * Support for setting `JSLink` on a list
+    * Support for removing taxonomy fields and their associated hidden fields
+    * Navigation extensions now supports search navigation
+    * Language neutral handling of error messages 
+    * Send email can now also use the CSOM `SendEmail` method
+    * `CreateTaxonomyField` now correctly set the ShowField property
+    * `CheckIn` and `CheckOut` methods are more resilient
     * Both **[PnP Core Nuget packages](https://www.nuget.org/packages?q=officedevpnp)** (cloud and on-premises) have been also updated accordingly.
-* **New** sample **[Core.UserProfiles.Sync](https://github.com/OfficeDev/PnP/tree/master/Samples/Core.UserProfiles.Sync)** shows how to push user profile properties from Azure AD to the SharePoint user profile store
-* **New** sample **[Core.ODataBatch](https://github.com/OfficeDev/PnP/tree/master/Samples/Core.ODataBatch)** shows how to perform batching of REST requests
-* **New** sample **[Core.WebPartOnAppWebPage](https://github.com/OfficeDev/PnP/tree/master/Samples/Core.WebPartOnAppWebPage)** shows how to provision a web part to a app web page by using a module
-* **New** sample **[Provisioning.Hybrid.Simple](https://github.com/OfficeDev/PnP/tree/master/Samples/Provisioning.Hybrid.Simple)** demonstrates the simplest possible hybrid setup with Azure storage queues, WebJobs and Service Bus relay
-* Updated sample **[Office365Api.Overview](https://github.com/OfficeDev/PnP/tree/master/Samples/Office365Api.Overview)** has been completely revamped: it now uses the Office 365 RTM API and a brand new MVC sample application has been added
-* Updated sample **[Core.JavaScriptCustomization](https://github.com/OfficeDev/PnP/tree/master/Samples/Core.JavaScriptInjection)** now properly deals with Minimal Download Strategy (MDS)
-* Updated sample **[OD4B.NavLinksInjection](https://github.com/OfficeDev/PnP/tree/master/Samples/OD4B.NavLinksInjection)** now properly deals with Minimal Download Strategy (MDS) and does not show duplicate navigation bars anymore
-* Updated sample **[AzureAD.GroupMembership](https://github.com/OfficeDev/PnP/tree/master/Samples/AzureAD.GroupMembership)** now uses Graph API 2.0 and shows some additional scenarios like getting all 
-* Updated sample **[Provisioning.SubSiteCreationApp](https://github.com/OfficeDev/PnP/tree/master/Samples/Provisioning.SubSiteCreationApp)** now does applies a custom theme and logo as part of the sub site provisioning
-* Updated sample **[Branding.ApplyBranding](https://github.com/OfficeDev/PnP/tree/master/Samples/Branding.ApplyBranding)** now supports activation and deactivation of branding
-* Updated component **[Core.TaxonomyPicker](https://github.com/OfficeDev/PnP/tree/master/Components/Core.TaxonomyPicker)** has improved CSS
-* **New** solution **[Governance.ContentTypeEnforceRetention](https://github.com/OfficeDev/PnP/tree/master/Solutions/Governance.ContentTypeEnforceRetention)** shows a console application designed to run periodically as a scheduled task or Azure WebJob. It will crawl all items in given site collections and find old items by last modified date on which you then can perform an action (e.g. archive old items, start a workflow,...)
-* **New** solution **[Governance.SiteUsageReport](https://github.com/OfficeDev/PnP/tree/master/Solutions/Governance.SiteUsageReport)** is a background task that gets data for all site collections in a tenant and sends an email with key statistics like used storage quota, the last content modification date, the count of the webs
-* Updated solution **[PowerShell.Commands](https://github.com/OfficeDev/PnP/tree/master/Solutions/PowerShell.Commands)**with additional commands and various other updates. See the [changelog](https://github.com/OfficeDev/PnP/blob/master/Solutions/PowerShell.Commands/changelog.md) of the PowerShell solution for more details
-* **New** **[Content Pack](https://github.com/OfficeDev/PnP/blob/master/Documentation/SharePoint2013andSharePointOnlineSolutionPacks.zip)** that now contains localization and user profile solutions and guidance
-* Updated the **[FTC reference solution](https://github.com/OfficeDev/PnP/tree/master/Reference%20Material)** by adding a module that deploys a document to the Contoso library
-* Added **[February community call](https://github.com/OfficeDev/PnP/tree/master/Documentation/Community%20Calls)** presentation
+* **New** sample **[Provisioning.Cloud.Async.WebJob](https://github.com/OfficeDev/PnP/tree/dev/Samples/Provisioning.Cloud.Async.WebJob)** demonstrates how to build an asynchronous self-service site collection provisioning solution using Azure Storage Queues and Azure WebJobs.
+* **New** sample **[Core.QueueWebJobUsage](https://github.com/OfficeDev/PnP/tree/dev/Samples/Core.QueueWebJobUsage)** shows how to perform operations on-demand with Azure WebJobs as continuously running operation, which will handle incoming requests from message queue.
+* **New** sample **[Core.AppEvents](https://github.com/OfficeDev/PnP/tree/dev/Samples/Core.AppEvents)** shows how to implement handlers for the AppInstalled and AppUninstalling events that:
+    - Incorporate rollback logic if the handler encounters an error.
+    - Incorporate "already done" logic to accommodate the fact that SharePoint retries the handler up to three more times if it fails or takes more than 30 seconds to complete.
+* **New** sample **[Core.AppEvents.HandlerDelegation](https://github.com/OfficeDev/PnP/tree/dev/Samples/Core.AppEvents.HandlerDelegation)** shows how to implement handlers for the AppInstalled and AppUninstalling events that:
+    - Incorporate rollback logic if the handler encounters an error.
+    - Incorporate "already done" logic to accommodate the fact that SharePoint retries the handler up to three more times if it fails or takes more than 30 seconds to complete.
+    - Use the handler delegation strategy to minimize calls from the handler web service to SharePoint.
+    - Use the CSOM classes **ExceptionHandlingScope** and **ConditionalScope**.
+* **New** sample **[Core.SiteInformation](https://github.com/OfficeDev/PnP/tree/dev/Samples/Core.SiteInformation)** shows information about the current site collection with a "Site Information" custom action menu item.
+* **New** sample **[Provisioning.Cloud.Workflow](https://github.com/OfficeDev/PnP/tree/dev/Samples/Provisioning.Cloud.Workflow)** shows how to use a workflow to provision a SharePoint site by using the remote provisioning pattern and CSOM triggered from the host web. This sample was ported from the MSDN code gallery.
+* **New** sample **[Provisioning.Cloud.Workflow.AppWeb](https://github.com/OfficeDev/PnP/tree/dev/Samples/Provisioning.Cloud.Workflow.AppWeb)** shows how to use a workflow to provision a SharePoint site by using the remote provisioning pattern and CSOM triggered from the app web. This sample was ported from the MSDN code gallery.
+* **New** sample **[Provisioning.Batch](https://github.com/OfficeDev/PnP/tree/dev/Samples/Provisioning.Batch)** demonstrates how to create a console app that provisions a batch of site collections by using the CSOM and the app model. This sample was ported from the MSDN code gallery.
+* Updated sample **[Core.LargeFileUpload](https://github.com/OfficeDev/PnP/tree/dev/Samples/Core.LargeFileUpload)** now shows how to **large file upload by uploading the file in parts**. There's also a table giving an overview of the various upload methods and guidance on when to use which one
+* Updated sample **[Office365Api.Overview](https://github.com/OfficeDev/PnP/tree/dev/Samples/Office365Api.Overview)** has been extended with a **ASP.Net forms sample**
+* Updated component **[Core.TaxonomyPicker](https://github.com/OfficeDev/PnP/tree/dev/Components/Core.TaxonomyPicker)** now can better handle large termsets + only loads the language resource file once if there are multiple instances on the same page. Overall a **nice performance improvement**.
+* **New** solution **[Core.TimerJobs.Samples](https://github.com/OfficeDev/PnP/tree/dev/Solutions/Core.TimerJobs.Samples)** shows how you can use the PnP Core timer job framework to create your own timer jobs. 10 different timer job samples will explain you the ins and outs of the PnP Core timer job framework
+* Updated solution **[PowerShell.Commands](https://github.com/OfficeDev/PnP/tree/master/Solutions/PowerShell.Commands)** with **additional commands and various other updates**. See the [changelog](https://github.com/OfficeDev/PnP/blob/master/Solutions/PowerShell.Commands/changelog.md) of the PowerShell solution for more details. Next to that the **individual commands now have documentation in the [MD format](https://github.com/OfficeDev/PnP/tree/dev/Solutions/PowerShell.Commands/Documentation)**.
+* All solutions and scenarios have been checked for obsolete PnP Core method usage and have been fixed when applicable
+* Updated the **[v15 CSOM assemblies](https://github.com/OfficeDev/PnP/tree/dev/Assemblies/15)** with the February CU updates* **New** **[Content Pack](https://github.com/OfficeDev/PnP/blob/master/Documentation/SharePoint2013andSharePointOnlineSolutionPacks.zip)** that now contains localization and user profile solutions and guidance
+* Updated **[February community call](https://github.com/OfficeDev/PnP/tree/master/Documentation/Community%20Calls)** presentation with latest version
+* New **[Community Information](https://github.com/OfficeDev/PnP/tree/dev/Documentation/Community%20Information)** folder for PnP community presentations 
 
 
 ### PnP Guidance articles ###
 A new [PnP Guidance](https://github.com/OfficeDev/PnP-Guidance) repository has been setup for working on articles. Part of these articles are already available on [MSDN](https://msdn.microsoft.com/en-us/library/office/dn904529.aspx) and more will follow. Everyone can update these articles via updating them in github and the changes will flow back to [MSDN](https://msdn.microsoft.com/en-us/library/office/dn904529.aspx) once the synchronization setup has been completed.
 
-There has been significant amount of new articles added to PnP MSDN node at http://aka.ms/OfficeDevPnPMSDN
+There's already a significant amount of articles that has been added to the **PnP MSDN node** at http://aka.ms/OfficeDevPnPMSDN
 
-The following articles have been moved over from the PnP guidance:
- * How to handle OneDrive for Business customization
- * How to configure SharePoint Provider-Hosted Apps for distribution
- * How to configure Office 365 API Projects for distribution
 
-Following articles have been added:
- * **New**: How to deploy Office 365 API samples to Microsoft Azure
- * **New**: Overview of the new capabilities added per CSOM release
- * **New**: The guidance of the ECM content pack has been created as articles
- * **New**: Getting Started with azure WebJobs ("timer jobs") for your Office 365 Sites
-
-## Key contributors for the February 2015 release
-Here’s the list of most activate contributors (in alphabetical order) during the month December. We are looking forward to continue working with such a talent and hope to get more additional people involved on this joint effort to help the community in the transition towards Office 365 and SharePoint app model techniques.
+## Key contributors for the March 2015 release
+Here’s the list of most activate contributors (in alphabetical order) during the month February. We are looking forward to continue working with such a talent and hope to get more additional people involved on this joint effort to help the community in the transition towards Office 365 and SharePoint app model techniques.
 
 **Thank you for your assistance and contributions from the behalf of the community. You are making a difference!**
-* Andrew Connell - [@andrewconnell](https://twitter.com/andrewconnell)
-* Eric Skaggs (http://www.catapultsystems.com) - [@skaggej](https://twitter.com/skaggej)
+
 * Erwin van Hunen (Knowit AB) - [@erwinvanhunen](https://twitter.com/erwinvanhunen)
-* Gavin Barron - [@gavinbarron](https://twitter.com/gavinbarron)
+* Guillermo Bas (ClearPeople) - [@guillebas](https://twitter.com/guillebas)
+* Matthieu Anceret - [@AnceretMatthieu](https://twitter.com/AnceretMatthieu/following)
+* Mikael Svenson - [@mikaelsvenson](https://twitter.com/mikaelsvenson) 
 * Nanddeep Nachan - [@NanddeepNachan](https://twitter.com/NanddeepNachan)
 * Paolo Pialorsi (PiaSys.com) - [@PaoloPia](https://twitter/paolopia) 
 * Patrik Björklund (Alloc IT) - [@pbjorklund](https://twitter.com/pbjorklund)
-* Robert Skyttberg (@NetRelations) - [@robertskyttberg](https://twitter.com/robertskyttberg)
+* Paul Schaeflein - [@paulschaeflein](https://twitter.com/paulschaeflein)
 * Radi Atanassov (OneBit Software) - [@RadiAtanassov](https://twitter.com/RadiAtanassov)
-* Tobias Zimmergren (Tozit AB) - [@zimmergren](http://twitter.com/zimmergren)
-* Torsten Schuster 
-* Vardhaman Deshpande (Content and Code) - [@vrdmn](https://twitter.com/vrdmn)
 
 Here’s the list of Microsoft people who have been closely involved on the PnP work during last month.
 
@@ -100,7 +98,7 @@ Here's some statistics from the PnP repository. It's great to see for example ho
 
 ### Traffic
 
-[pic]
+![](http://i.imgur.com/twHP3DX.png)
 
 ### Punch Card
 
