@@ -13,7 +13,7 @@ As announced in previous community calls this version is cleaned from obsolete m
 ## Latest changes
 ### PnP ###
 * **[PnP Core](https://github.com/OfficeDev/PnP/tree/master/OfficeDevPnP.Core)**: Lots of re-factoring done to improve code quality and completeness:
-    * **[Timer job engine](https://github.com/OfficeDev/PnP/tree/dev/OfficeDevPnP.Core/OfficeDevPnP.Core/Framework/TimerJobs)** is part of the PnP Core. Extensive documentation can be found [here](https://github.com/OfficeDev/PnP/blob/dev/OfficeDevPnP.Core/TimerJob%20Framework.md)
+    * **[Timer job engine](https://github.com/OfficeDev/PnP/tree/master/OfficeDevPnP.Core/OfficeDevPnP.Core/Framework/TimerJobs)** is part of the PnP Core. Extensive documentation can be found [here](https://github.com/OfficeDev/PnP/blob/master/OfficeDevPnP.Core/TimerJob%20Framework.md)
     * Updated logging implementation...based on `Trace` class
     * Search extensions that support configuring the search center and importing/exporting search settings
     * Support for setting variations settings and for creating variation labels
@@ -25,29 +25,29 @@ As announced in previous community calls this version is cleaned from obsolete m
     * `CreateTaxonomyField` now correctly set the ShowField property
     * `CheckIn` and `CheckOut` methods are more resilient
     * Both **[PnP Core Nuget packages](https://www.nuget.org/packages?q=officedevpnp)** (cloud and on-premises) have been also updated accordingly.
-* **New** sample **[Provisioning.Cloud.Async.WebJob](https://github.com/OfficeDev/PnP/tree/dev/Samples/Provisioning.Cloud.Async.WebJob)** demonstrates how to build an asynchronous self-service site collection provisioning solution using Azure Storage Queues and Azure WebJobs.
-* **New** sample **[Core.QueueWebJobUsage](https://github.com/OfficeDev/PnP/tree/dev/Samples/Core.QueueWebJobUsage)** shows how to perform operations on-demand with Azure WebJobs as continuously running operation, which will handle incoming requests from message queue.
-* **New** sample **[Core.AppEvents](https://github.com/OfficeDev/PnP/tree/dev/Samples/Core.AppEvents)** shows how to implement handlers for the AppInstalled and AppUninstalling events that:
+* **New** sample **[Provisioning.Cloud.Async.WebJob](https://github.com/OfficeDev/PnP/tree/master/Samples/Provisioning.Cloud.Async.WebJob)** demonstrates how to build an asynchronous self-service site collection provisioning solution using Azure Storage Queues and Azure WebJobs.
+* **New** sample **[Core.QueueWebJobUsage](https://github.com/OfficeDev/PnP/tree/master/Samples/Core.QueueWebJobUsage)** shows how to perform operations on-demand with Azure WebJobs as continuously running operation, which will handle incoming requests from message queue.
+* **New** sample **[Core.AppEvents](https://github.com/OfficeDev/PnP/tree/master/Samples/Core.AppEvents)** shows how to implement handlers for the AppInstalled and AppUninstalling events that:
     - Incorporate rollback logic if the handler encounters an error.
     - Incorporate "already done" logic to accommodate the fact that SharePoint retries the handler up to three more times if it fails or takes more than 30 seconds to complete.
-* **New** sample **[Core.AppEvents.HandlerDelegation](https://github.com/OfficeDev/PnP/tree/dev/Samples/Core.AppEvents.HandlerDelegation)** shows how to implement handlers for the AppInstalled and AppUninstalling events that:
+* **New** sample **[Core.AppEvents.HandlerDelegation](https://github.com/OfficeDev/PnP/tree/master/Samples/Core.AppEvents.HandlerDelegation)** shows how to implement handlers for the AppInstalled and AppUninstalling events that:
     - Incorporate rollback logic if the handler encounters an error.
     - Incorporate "already done" logic to accommodate the fact that SharePoint retries the handler up to three more times if it fails or takes more than 30 seconds to complete.
     - Use the handler delegation strategy to minimize calls from the handler web service to SharePoint.
     - Use the CSOM classes **ExceptionHandlingScope** and **ConditionalScope**.
-* **New** sample **[Core.SiteInformation](https://github.com/OfficeDev/PnP/tree/dev/Samples/Core.SiteInformation)** shows information about the current site collection with a "Site Information" custom action menu item.
-* **New** sample **[Provisioning.Cloud.Workflow](https://github.com/OfficeDev/PnP/tree/dev/Samples/Provisioning.Cloud.Workflow)** shows how to use a workflow to provision a SharePoint site by using the remote provisioning pattern and CSOM triggered from the host web. This sample was ported from the MSDN code gallery.
-* **New** sample **[Provisioning.Cloud.Workflow.AppWeb](https://github.com/OfficeDev/PnP/tree/dev/Samples/Provisioning.Cloud.Workflow.AppWeb)** shows how to use a workflow to provision a SharePoint site by using the remote provisioning pattern and CSOM triggered from the app web. This sample was ported from the MSDN code gallery.
-* **New** sample **[Provisioning.Batch](https://github.com/OfficeDev/PnP/tree/dev/Samples/Provisioning.Batch)** demonstrates how to create a console app that provisions a batch of site collections by using the CSOM and the app model. This sample was ported from the MSDN code gallery.
-* Updated sample **[Core.LargeFileUpload](https://github.com/OfficeDev/PnP/tree/dev/Samples/Core.LargeFileUpload)** now shows how to **large file upload by uploading the file in parts**. There's also a table giving an overview of the various upload methods and guidance on when to use which one
-* Updated sample **[Office365Api.Overview](https://github.com/OfficeDev/PnP/tree/dev/Samples/Office365Api.Overview)** has been extended with a **ASP.Net forms sample**
-* Updated component **[Core.TaxonomyPicker](https://github.com/OfficeDev/PnP/tree/dev/Components/Core.TaxonomyPicker)** now can better handle large termsets + only loads the language resource file once if there are multiple instances on the same page. Overall a **nice performance improvement**.
-* **New** solution **[Core.TimerJobs.Samples](https://github.com/OfficeDev/PnP/tree/dev/Solutions/Core.TimerJobs.Samples)** shows how you can use the PnP Core timer job framework to create your own timer jobs. 10 different timer job samples will explain you the ins and outs of the PnP Core timer job framework
-* Updated solution **[PowerShell.Commands](https://github.com/OfficeDev/PnP/tree/master/Solutions/PowerShell.Commands)** with **additional commands and various other updates**. See the [changelog](https://github.com/OfficeDev/PnP/blob/master/Solutions/PowerShell.Commands/changelog.md) of the PowerShell solution for more details. Next to that the **individual commands now have documentation in the [MD format](https://github.com/OfficeDev/PnP/tree/dev/Solutions/PowerShell.Commands/Documentation)**.
+* **New** sample **[Core.SiteInformation](https://github.com/OfficeDev/PnP/tree/master/Samples/Core.SiteInformation)** shows information about the current site collection with a "Site Information" custom action menu item.
+* **New** sample **[Provisioning.Cloud.Workflow](https://github.com/OfficeDev/PnP/tree/master/Samples/Provisioning.Cloud.Workflow)** shows how to use a workflow to provision a SharePoint site by using the remote provisioning pattern and CSOM triggered from the host web. This sample was ported from the MSDN code gallery.
+* **New** sample **[Provisioning.Cloud.Workflow.AppWeb](https://github.com/OfficeDev/PnP/tree/master/Samples/Provisioning.Cloud.Workflow.AppWeb)** shows how to use a workflow to provision a SharePoint site by using the remote provisioning pattern and CSOM triggered from the app web. This sample was ported from the MSDN code gallery.
+* **New** sample **[Provisioning.Batch](https://github.com/OfficeDev/PnP/tree/master/Samples/Provisioning.Batch)** demonstrates how to create a console app that provisions a batch of site collections by using the CSOM and the app model. This sample was ported from the MSDN code gallery.
+* Updated sample **[Core.LargeFileUpload](https://github.com/OfficeDev/PnP/tree/master/Samples/Core.LargeFileUpload)** now shows how to **large file upload by uploading the file in parts**. There's also a table giving an overview of the various upload methods and guidance on when to use which one
+* Updated sample **[Office365Api.Overview](https://github.com/OfficeDev/PnP/tree/master/Samples/Office365Api.Overview)** has been extended with a **ASP.Net forms sample**
+* Updated component **[Core.TaxonomyPicker](https://github.com/OfficeDev/PnP/tree/master/Components/Core.TaxonomyPicker)** now can better handle large termsets + only loads the language resource file once if there are multiple instances on the same page. Overall a **nice performance improvement**.
+* **New** solution **[Core.TimerJobs.Samples](https://github.com/OfficeDev/PnP/tree/master/Solutions/Core.TimerJobs.Samples)** shows how you can use the PnP Core timer job framework to create your own timer jobs. 10 different timer job samples will explain you the ins and outs of the PnP Core timer job framework
+* Updated solution **[PowerShell.Commands](https://github.com/OfficeDev/PnP/tree/master/Solutions/PowerShell.Commands)** with **additional commands and various other updates**. See the [changelog](https://github.com/OfficeDev/PnP/blob/master/Solutions/PowerShell.Commands/changelog.md) of the PowerShell solution for more details. Next to that the **individual commands now have documentation in the [MD format](https://github.com/OfficeDev/PnP/tree/master/Solutions/PowerShell.Commands/Documentation)**.
 * All solutions and scenarios have been checked for obsolete PnP Core method usage and have been fixed when applicable
-* Updated the **[v15 CSOM assemblies](https://github.com/OfficeDev/PnP/tree/dev/Assemblies/15)** with the February CU updates 
+* Updated the **[v15 CSOM assemblies](https://github.com/OfficeDev/PnP/tree/master/Assemblies/15)** with the February CU updates 
 * Updated **[February community call](https://github.com/OfficeDev/PnP/tree/master/Documentation/Community%20Calls)** presentation with latest version
-* New **[Community Information](https://github.com/OfficeDev/PnP/tree/dev/Documentation/Community%20Information)** folder for PnP community presentations 
+* New **[Community Information](https://github.com/OfficeDev/PnP/tree/master/Documentation/Community%20Information)** folder for PnP community presentations 
 
 
 ### PnP Guidance articles ###
