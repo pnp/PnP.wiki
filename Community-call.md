@@ -14,6 +14,12 @@ Lync link - https://join.microsoft.com/meet/vesaj/M4L6QF05
 Check the suitable phone number for your from here: [https://join.microsoft.com/dialin](https://join.microsoft.com/dialin)
 
 ---
+## March 2015 (10th) notes and material
+Run though of the key changes and new material released as part of the March release as a typical run through of the slides. Demos in input as follows
+* Site provisioning framework (Frank Marasco) - design presented and your input requested
+* Remote timer job introduction (Bert Jansen) - how does it work and how you can use it
+* Few additional demos is time permits
+
 ## February 2015 (10th) notes and material
 Recording of the call is available from the [PnP Channel 9 section](http://channel9.msdn.com/blogs/OfficeDevPnP/Office-365-Developer-Patterns-and-Practices-February-2015-Community-Call) and [presentation](https://github.com/OfficeDev/PnP/blob/dev/Documentation/Community%20Calls/PnP%20Community%20Call%20-%202015%20February.pptx?raw=true) is available from the GitHub repo.
 
