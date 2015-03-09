@@ -14,7 +14,7 @@ Lync link - https://join.microsoft.com/meet/vesaj/M4L6QF05
 Check the suitable phone number for your from here: [https://join.microsoft.com/dialin](https://join.microsoft.com/dialin)
 
 ---
-## March 2015 (10th) notes and material
+## March 2015 (10th) agenda
 Run though of the key changes and new material released as part of the March release as a typical run through of the slides. Demos in input as follows
 * Site provisioning framework (Frank Marasco) - design presented and your input requested
 * Remote timer job introduction (Bert Jansen) - how does it work and how you can use it
