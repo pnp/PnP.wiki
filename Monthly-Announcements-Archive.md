@@ -1,5 +1,6 @@
 This is TOC for archived monthly announcements
 
+* [April 2015](https://github.com/OfficeDev/PnP/wiki/Monthly-Update-2015-April)
 * [March 2015](https://github.com/OfficeDev/PnP/wiki/Monthly-Update-2015-March)
 * [February 2015](https://github.com/OfficeDev/PnP/wiki/Monthly-Update-2015-February)
 * [January 2015](https://github.com/OfficeDev/PnP/wiki/Monthly-Update-2015-January)
