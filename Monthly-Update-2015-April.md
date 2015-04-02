@@ -19,14 +19,14 @@ We will provide significant amount of additional samples and documentation in up
 
 ### PnP ###
 * **[PnP Core](https://github.com/OfficeDev/PnP/tree/master/OfficeDevPnP.Core)**: Lots of re-factoring done to improve code quality and completeness:
-    * **[Provisioning engine](https://github.com/OfficeDev/PnP/tree/dev/OfficeDevPnP.Core/OfficeDevPnP.Core/Framework/Provisioning)** is part of the PnP Core.
+    * **[Provisioning engine](https://github.com/OfficeDev/PnP/tree/master/OfficeDevPnP.Core/OfficeDevPnP.Core/Framework/Provisioning)** is part of the PnP Core.
     * Remove content types from list support.
     * Both **[PnP Core Nuget packages](https://www.nuget.org/packages?q=officedevpnp)** (cloud and on-premises) have been also updated accordingly.
-* **New** sample **[Core.MMSNavigationSample](https://github.com/OfficeDev/PnP/tree/dev/Samples/Core.MMSNavigationSample)** demonstrates how to you can create MMS Based navigation for a site collection
-* **New** sample **[ECM.DocumentSets](https://github.com/OfficeDev/PnP/tree/dev/Samples/ECM.DocumentSets)** demonstrates how to use the new documentset CSOM API.
-* **New** sample **[Core.ListItemChangeMonitor](https://github.com/OfficeDev/PnP/tree/dev/Samples/Core.ListItemChangeMonitor)** shows how to apply the ChangeQuery object to monitor list item changes.
-* **New** scenario **[Provisioning.Framework.Console](https://github.com/OfficeDev/PnP/tree/dev/Scenarios/Provisioning.Framework.Console)** demonstrates the basic usage of the PnP provisioning engine.
-* **New** solution **[Core.CDNManager](https://github.com/OfficeDev/PnP/tree/dev/Solutions/Core.CDNManager)**. The CDN Manager is used to manage Content Delivery Network (CDN) references for JavaScript Libraries and Cascading Style Sheets (CSS) in SharePoint 2013 sites. Using the CDN Manager prevents multiple references to the same library and conflicts between libraries that may arise when such references are not managed globally.
+* **New** sample **[Core.MMSNavigationSample](https://github.com/OfficeDev/PnP/tree/master/Samples/Core.MMSNavigationSample)** demonstrates how to you can create MMS Based navigation for a site collection
+* **New** sample **[ECM.DocumentSets](https://github.com/OfficeDev/PnP/tree/master/Samples/ECM.DocumentSets)** demonstrates how to use the new documentset CSOM API.
+* **New** sample **[Core.ListItemChangeMonitor](https://github.com/OfficeDev/PnP/tree/master/Samples/Core.ListItemChangeMonitor)** shows how to apply the ChangeQuery object to monitor list item changes.
+* **New** scenario **[Provisioning.Framework.Console](https://github.com/OfficeDev/PnP/tree/master/Scenarios/Provisioning.Framework.Console)** demonstrates the basic usage of the PnP provisioning engine.
+* **New** solution **[Core.CDNManager](https://github.com/OfficeDev/PnP/tree/master/Solutions/Core.CDNManager)**. The CDN Manager is used to manage Content Delivery Network (CDN) references for JavaScript Libraries and Cascading Style Sheets (CSS) in SharePoint 2013 sites. Using the CDN Manager prevents multiple references to the same library and conflicts between libraries that may arise when such references are not managed globally.
 * Updated solution **[PowerShell.Commands](https://github.com/OfficeDev/PnP/tree/master/Solutions/PowerShell.Commands)** with **additional commands and various other updates**. See the [changelog](https://github.com/OfficeDev/PnP/blob/master/Solutions/PowerShell.Commands/changelog.md) of the PowerShell solution for more details. Next to that the **individual commands now have documentation in the [MD format](https://github.com/OfficeDev/PnP/tree/master/Solutions/PowerShell.Commands/Documentation)**.
 * Updated the **[v15 CSOM assemblies](https://github.com/OfficeDev/PnP/tree/master/Assemblies/15)** with the March CU updates 
 * Updated **[March community call](https://github.com/OfficeDev/PnP/tree/master/Documentation/Community%20Calls)** presentation with latest version
