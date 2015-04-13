@@ -16,6 +16,12 @@ Lync link - https://join.microsoft.com/meet/vesaj/M4L6QF05
 Check the suitable phone number for your from here: [https://join.microsoft.com/dialin](https://join.microsoft.com/dialin)
 
 ---
+## April 2015 (14th) agenda
+Run though of the key changes and new material released as part of the April release as a typical run through of the slides. Demos in input as follows
+* Site provisioning framework (Paolo Pialorsi) - Demonstration of the core
+* Upcoming provisioning solution UI demonstration (Brian Michely)
+* Few additional demos if time permits
+
 ## March 2015 (10th) agenda
 Run though of the key changes and new material released as part of the March release as a typical run through of the slides. Demos in input as follows
 * Site provisioning framework (Frank Marasco) - design presented and your input requested on the schema design
