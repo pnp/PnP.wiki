@@ -10,7 +10,7 @@ Next call on 14th of April. Lync link below or download the ICS file.
 
 * April - June 2015. 2nd Tuesday of each month at 5 PM CET / 8 AM PST - Conference ID: 2611083
 Lync link - https://join.microsoft.com/meet/vesaj/M4L6QF05
-[ICS Download](https://github.com/OfficeDev/PnP/tree/dev/Documentation/Community%20Calls)
+[ICS Download](https://www.yammer.com/itpronetwork/uploaded_files/32112139) - At PnP Yammer group
 
 Check the suitable phone number for your from here: [https://join.microsoft.com/dialin](https://join.microsoft.com/dialin)
 
