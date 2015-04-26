@@ -6,7 +6,7 @@ Times are in Central Europe (CET) and in Pacific Standard Time (PST).
 
 ---
 
-Next call on 14th of April. Lync link below or download the ICS file. 
+Next call on 12th of May. Lync link below or download the ICS file. 
 
 * April - June 2015. 2nd Tuesday of each month at 5 PM CET / 8 AM PST - Conference ID: 2611083
 Lync link - https://join.microsoft.com/meet/vesaj/M4L6QF05
@@ -15,6 +15,12 @@ Lync link - https://join.microsoft.com/meet/vesaj/M4L6QF05
 Check the suitable phone number for your from here: [https://join.microsoft.com/dialin](https://join.microsoft.com/dialin)
 
 ---
+## May 2015 (12th) agenda
+Run though of the key changes and new material released as part of the May release as a typical run through of the slides. Demos in input as follows
+* Site provisioning engine usage (TBD) - Demonstration of using the PnP engine in solutions
+* New JSLink sample (Martin Hatch) - Not confirmed
+* New Office client apps (Doug Perkins) - Not confirmed
+
 ## April 2015 (14th) agenda
 Run though of the key changes and new material released as part of the April release as a typical run through of the slides. Demos in input as follows
 * Site provisioning framework (Paolo Pialorsi) - Demonstration of the core
