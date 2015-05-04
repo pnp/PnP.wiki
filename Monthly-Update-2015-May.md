@@ -13,6 +13,8 @@ The first version of the provisioning engine was released with the April release
 * Support for adding web parts to web part and wiki pages
 * Support for site collection managed metadata 
 * DataRow support to add rows during provisioning
+* Support for lookup columns
+* Support for taxonomy fields
 * Support for setting properties on added files
 * Progress delegate to monitor progress
 * Fixes for on-premises usage 
