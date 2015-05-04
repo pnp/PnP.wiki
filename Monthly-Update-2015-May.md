@@ -119,9 +119,9 @@ Here's some statistics from the PnP repository. It's great to see for example ho
 
 ![](http://i.imgur.com/cCEPUPv.png)
 
-### Traffic (to update)
+### Traffic
 
-![](http://i.imgur.com/9XkxORO.png)
+![](http://i.imgur.com/oFV4aHU.png)
 
 ### Punch Card
 
