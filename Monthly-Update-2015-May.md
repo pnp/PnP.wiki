@@ -104,7 +104,7 @@ Here’s the list of Microsoft people who have been closely involved on the PnP 
 * Frank Chen (Microsoft)
 * Frank Marasco (Microsoft) - [@frank_marasco](https://twitter.com/frank_marasco)
 * Jeremy Thake (Microsoft) - [@jthake](https://twitter.com/jthake)
-* Jonathan Huss (Microsoft)
+* Jonathan Huss (Microsoft) - [@JonathanHuss](https://twitter.com/JonathanHuss)
 * Kiki Shuxteau (Microsoft)
 * Laura Graham (Microsoft)
 * Reeza Ali (Microsoft)
