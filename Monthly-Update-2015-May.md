@@ -85,7 +85,7 @@ Here’s the list of most activate contributors (in alphabetical order) during t
 * Paul Schaeflein - [@paulschaeflein](https://twitter.com/paulschaeflein)
 * Radi Atanassov (OneBit Software) - [@RadiAtanassov](https://twitter.com/RadiAtanassov)
 * Ronald Booden (www.booden.net)
-* Sly Gryphon (Readify) - [sgryphon](https://twitter.com/sgryphon)
+* Sly Gryphon (Readify) - [@sgryphon](https://twitter.com/sgryphon)
 * Stefan Bauer (n8d) - [@StfBauer](https://twitter.com/StfBauer)
 * Todd Baginski (Canviz LLC) - [@toddbaginski](https://twitter.com/toddbaginski)
 * Torsten Schuster (http://sutor.ws) - [@tsc_sutor](https://twitter.com/tsc_sutor)
