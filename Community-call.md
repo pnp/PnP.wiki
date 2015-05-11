@@ -22,38 +22,28 @@ Run though of the key changes and new material released as part of the May relea
 * Make your team site responsive via CSS (Bert Jansen - if time permits)
 
 ## April 2015 (14th) agenda
-Run though of the key changes and new material released as part of the April release as a typical run through of the slides. Demos in input as follows
-* Site provisioning framework (Paolo Pialorsi) - Demonstration of the core
-* Upcoming provisioning solution UI demonstration (Brian Michely)
-* Few additional demos if time permits
+Recording of the call is available from the [PnP Channel 9 section](http://channel9.msdn.com/blogs/OfficeDevPnP/Office-365-Developer-Patterns-and-Practices-April-2015-Community-Call) and [presentation](https://github.com/OfficeDev/PnP-Guidance/blob/master/documentation/Community%20Calls/PnP%20Community%20Call%20-%202015%20April.pptx?raw=true) is available from the GitHub repo.
 
 ## March 2015 (10th) agenda
-Run though of the key changes and new material released as part of the March release as a typical run through of the slides. Demos in input as follows
-* Site provisioning framework (Frank Marasco) - design presented and your input requested on the schema design
-* Remote timer job introduction (Bert Jansen) - how does it work and how you can use it in on-premises or in the cloud
-* Few additional demos if time permits
+Recording of the call is available from the [PnP Channel 9 section](http://channel9.msdn.com/blogs/OfficeDevPnP/Office-365-Developer-Patterns-and-Practices-March-2015-Community-Call) and [presentation](https://github.com/OfficeDev/PnP-Guidance/blob/master/documentation/Community%20Calls/PnP%20Community%20Call%20-%202015%20March.pptx?raw=true) is available from the GitHub repo.
 
 ## February 2015 (10th) notes and material
-Recording of the call is available from the [PnP Channel 9 section](http://channel9.msdn.com/blogs/OfficeDevPnP/Office-365-Developer-Patterns-and-Practices-February-2015-Community-Call) and [presentation](https://github.com/OfficeDev/PnP/blob/dev/Documentation/Community%20Calls/PnP%20Community%20Call%20-%202015%20February.pptx?raw=true) is available from the GitHub repo.
+Recording of the call is available from the [PnP Channel 9 section](http://channel9.msdn.com/blogs/OfficeDevPnP/Office-365-Developer-Patterns-and-Practices-February-2015-Community-Call) and [presentation](https://github.com/OfficeDev/PnP-Guidance/blob/master/documentation/Community%20Calls/PnP%20Community%20Call%20-%202015%20February.pptx?raw=true) is available from the GitHub repo.
 
 ## January 2015 (13th) notes and material
-Recording of the call is available from the [PnP Channel 9 section](http://channel9.msdn.com/blogs/OfficeDevPnP/Office-365-Developer-Patterns-and-Practices-January-2015-Community-Call) and [presentation](https://github.com/OfficeDev/PnP/blob/master/Documentation/Community%20Calls/PnP%20Community%20Call%20-%202015%20January.pptx?raw=true) is available from the GitHub repo.
+Recording of the call is available from the [PnP Channel 9 section](http://channel9.msdn.com/blogs/OfficeDevPnP/Office-365-Developer-Patterns-and-Practices-January-2015-Community-Call) and [presentation](https://github.com/OfficeDev/PnP-Guidance/blob/master/documentation/Community%20Calls/PnP%20Community%20Call%20-%202015%20January.pptx?raw=true) is available from the GitHub repo.
 
 ## December 2014 (16th) notes and material
-Recording of the call is available from the [PnP Channel 9 section](http://channel9.msdn.com/blogs/OfficeDevPnP/OfficeDevPnP-Dec-2014-CC) and [presentation](https://github.com/OfficeDev/PnP/blob/master/Documentation/Community%20Calls/PnP%20Community%20Call%20-%20December%202014.pptx?raw=true) is available from the GitHub repo.
-
-* Good discussions and we agreed that with next calls we will start doing more demos on the new improvements, so that people can actually see live what has been changed and how it can benefit them.
+Recording of the call is available from the [PnP Channel 9 section](http://channel9.msdn.com/blogs/OfficeDevPnP/OfficeDevPnP-Dec-2014-CC) and [presentation](https://github.com/OfficeDev/PnP-Guidance/blob/master/documentation/Community%20Calls/PnP%20Community%20Call%20-%202014%20December.pptx?raw=true) is available from the GitHub repo.
 
 ## November 2014 (11th) Notes and material
-Presentation used in [November call](https://github.com/OfficeDev/PnP/blob/dev/Documentation/Community%20Calls/PnP%20Community%20Call%20-%20November%202014.pptx?raw=true) is available from the GitHub repo.
-
-* Good participation rate and fair amount of questions, suggestions and feedback
+Presentation used in [November call](https://github.com/OfficeDev/PnP-Guidance/blob/master/documentation/Community%20Calls/PnP%20Community%20Call%20-%202014%20November.pptx?raw=true) is available from the GitHub repo.
 
 ## October 2014 (14th) - Notes and material 
-Presentation used in [October call](https://github.com/OfficeDev/PnP/blob/dev/Documentation/Community%20Calls/PnP%20Community%20Call%20-%20October%202014.pptx?raw=true) is available from the GitHub repo.
+Presentation used in [October call](https://github.com/OfficeDev/PnP-Guidance/blob/master/documentation/Community%20Calls/PnP%20Community%20Call%20-%202014%20October.pptx?raw=true) is available from the GitHub repo.
 
 ## September 2014 (16th) - Notes and material 
-Presentation used in [September call](https://github.com/OfficeDev/PnP/blob/dev/Documentation/Community%20Calls/PnP%20Community%20Call%20-%20September%202014.pptx?raw=true) is available from the GitHub repo.
+Presentation used in [September call](https://github.com/OfficeDev/PnP-Guidance/blob/master/documentation/Community%20Calls/PnP%20Community%20Call%20-%202014%20September.pptx?raw=true) is available from the GitHub repo.
 
 
 ---
