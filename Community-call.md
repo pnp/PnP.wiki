@@ -21,10 +21,10 @@ Run though of the key changes and new material released as part of the May relea
 * New Office client apps (Doug Perkins)
 * Make your team site responsive via CSS (Bert Jansen - if time permits)
 
-## April 2015 (14th) agenda
+## April 2015 (14th) notes and material
 Recording of the call is available from the [PnP Channel 9 section](http://channel9.msdn.com/blogs/OfficeDevPnP/Office-365-Developer-Patterns-and-Practices-April-2015-Community-Call) and [presentation](https://github.com/OfficeDev/PnP-Guidance/blob/master/documentation/Community%20Calls/PnP%20Community%20Call%20-%202015%20April.pptx?raw=true) is available from the GitHub repo.
 
-## March 2015 (10th) agenda
+## March 2015 (10th) notes and material
 Recording of the call is available from the [PnP Channel 9 section](http://channel9.msdn.com/blogs/OfficeDevPnP/Office-365-Developer-Patterns-and-Practices-March-2015-Community-Call) and [presentation](https://github.com/OfficeDev/PnP-Guidance/blob/master/documentation/Community%20Calls/PnP%20Community%20Call%20-%202015%20March.pptx?raw=true) is available from the GitHub repo.
 
 ## February 2015 (10th) notes and material
