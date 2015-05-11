@@ -17,9 +17,9 @@ Check the suitable phone number for your from here: [https://join.microsoft.com/
 ---
 ## May 2015 (12th) agenda
 Run though of the key changes and new material released as part of the May release as a typical run through of the slides. Demos in input as follows
-* Site provisioning engine usage (TBD) - Demonstration of using the PnP engine in solutions
-* New JSLink sample (Martin Hatch) - Not confirmed
-* New Office client apps (Doug Perkins) - Not confirmed
+* New JSLink sample (Martin Hatch) 
+* New Office client apps (Doug Perkins)
+* Make your team site responsive via CSS (Bert Jansen - if time permits)
 
 ## April 2015 (14th) agenda
 Run though of the key changes and new material released as part of the April release as a typical run through of the slides. Demos in input as follows
