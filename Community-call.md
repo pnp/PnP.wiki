@@ -15,11 +15,9 @@ Lync link - https://join.microsoft.com/meet/vesaj/M4L6QF05
 Check the suitable phone number for your from here: [https://join.microsoft.com/dialin](https://join.microsoft.com/dialin)
 
 ---
-## May 2015 (12th) agenda
-Run though of the key changes and new material released as part of the May release as a typical run through of the slides. Demos in input as follows
-* New JSLink sample (Martin Hatch) 
-* New Office client apps (Doug Perkins)
-* Make your team site responsive via CSS (Bert Jansen - if time permits)
+## May 2015 (12th) notes and material
+Recording of the call is available from the [PnP Channel 9 section](http://channel9.msdn.com/blogs/OfficeDevPnP/Office-365-Developer-Patterns-and-Practices-May-2015-Community-Call) and [presentation](https://github.com/OfficeDev/PnP-Guidance/blob/master/documentation/Community%20Calls/PnP%20Community%20Call%20-%202015%20May.pptx?raw=true) is available from the GitHub repo.
+
 
 ## April 2015 (14th) notes and material
 Recording of the call is available from the [PnP Channel 9 section](http://channel9.msdn.com/blogs/OfficeDevPnP/Office-365-Developer-Patterns-and-Practices-April-2015-Community-Call) and [presentation](https://github.com/OfficeDev/PnP-Guidance/blob/master/documentation/Community%20Calls/PnP%20Community%20Call%20-%202015%20April.pptx?raw=true) is available from the GitHub repo.
