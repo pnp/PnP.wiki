@@ -7,7 +7,7 @@ Agenda for the 9th of June (8 AM PST) [community call](https://github.com/Office
 - Summary on the June release and upcoming changes in program - [Vesa Juvonen](https://twitter.com/vesajuvonen) ~30 min
 - New provisioning solution using PnP engine - [Frank Marasco](https://twitter.com/frank_marasco) ~10 min
 - Latest in PnP PowerShell - [Erwin van Hunen](https://twitter.com/erwinvanhunen) ~10 min
-- Office 365 Add-in with groups authorization - [Luis Esteban Valencia](https://twitter.com/levalencia) ~10 min - _not confirmed_
+- Possible 3rd demo - work in progress
 
 We have also **opened up the PnP usage survey to collect your input** related on the direction of the PnP program. Your input truly matters, so we would highly appreciate if you have time to answer to following survey
 
