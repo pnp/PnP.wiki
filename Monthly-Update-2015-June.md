@@ -36,10 +36,10 @@ The first version of the [PnP remote provisioning engine](http://channel9.msdn.c
     * Check for illegal characters for file, folder and site creation
     * Updated unit tests to better support app-only and on-premises testing
     * Both **[PnP Core Nuget packages](https://www.nuget.org/packages?q=officedevpnp)** (cloud and on-premises) have been also updated accordingly.
-* **New** solution **[Provisioning.UX.App](https://github.com/OfficeDev/PnP/tree/dev/Solutions/Provisioning.UX.App)** which shows a more comprehensive solution build around the PnP provisioning engine.
+* **New** solution **[Provisioning.UX.App](https://github.com/OfficeDev/PnP/tree/master/Solutions/Provisioning.UX.App)** which shows a more comprehensive solution build around the PnP provisioning engine.
 * **New** sample **[Core.JSOM.BinaryUpload](https://github.com/OfficeDev/PnP/tree/master/Samples/Core.JSOM.BinaryUpload)** demonstrates how to upload binary files from SharePoint Hosted App to the host web.
-* **New** sample **[Core.ManageUserCustomActions](https://github.com/OfficeDev/PnP/tree/dev/Samples/Core.ManageUserCustomAction)** shows how to manage UserCustomActions Objects using a Form interface where is possible to include/edit/delete UserCustomActions.
-* **New** sample **[AzureAD.GroupAuthorization](https://github.com/OfficeDev/PnP/tree/dev/Samples/AzureAD.GroupAuthorization)** shows how to use windows Azure Active directory and the groups to authorize actions in your asp.net MVC app or Office 365 Add-In
+* **New** sample **[Core.ManageUserCustomActions](https://github.com/OfficeDev/PnP/tree/master/Samples/Core.ManageUserCustomAction)** shows how to manage UserCustomActions Objects using a Form interface where is possible to include/edit/delete UserCustomActions.
+* **New** sample **[AzureAD.GroupAuthorization](https://github.com/OfficeDev/PnP/tree/master/Samples/AzureAD.GroupAuthorization)** shows how to use windows Azure Active directory and the groups to authorize actions in your asp.net MVC app or Office 365 Add-In
 * Updated sample **[Branding.JSLink](https://github.com/OfficeDev/PnP/tree/master/Samples/Branding.JSLink)** to include also sample which transforms an announcements list into an accordion
 * Updated scenario **[Provisioning.Framework.Console ](https://github.com/OfficeDev/PnP/tree/master/Scenarios/Provisioning.Framework.Console)** to support both Office 365 and on-premises as target SharePoint site 
 * Updated **[PowerShell.Commands](https://github.com/OfficeDev/PnP/tree/master/Solutions/PowerShell.Commands)** with new CommandLets and with few fixes
@@ -119,7 +119,7 @@ Here's some statistics from the PnP repository. It's great to see the growing co
 
 ### Contributions
 
-
+![](http://i.imgur.com/LDMKbBv.png)
 
 ### Traffic
 
@@ -127,7 +127,7 @@ Here's some statistics from the PnP repository. It's great to see the growing co
 
 ### Punch Card
 
-
+![](http://i.imgur.com/gExDsAm.png)
 
 See [About Repository Graphs](https://help.github.com/articles/about-repository-graphs/) for more details on above statistics.
 
