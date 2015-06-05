@@ -1,4 +1,4 @@
-The **Office 365 Developer Patterns and Practices** project was announced at the end of July 2014 and there has been tremendous interest for the project since, which we truly appreciate! Pnp program is open source communiyt program for community to contribute their learnings between each other. We have received lots of valuable contributions from the community and input on the overall planning. This wiki page is collecting the highlights from the past month.
+The **Office 365 Developer Patterns and Practices** project was announced at the end of July 2014 and there has been tremendous interest for the project since, which we truly appreciate! The PnP program is an open source community program for community to contribute their learning between each other. We have received lots of valuable contributions from the community and input on the overall planning. This wiki page is collecting the highlights from the past month.
 
 We will also cover the details of the latest release during our [June community call](https://github.com/OfficeDev/PnP/wiki/Community-call) on Tuesday June 9th. If you are interested on seeing some of the new samples in action and hear about the future then feel free to join that call.
 
@@ -9,7 +9,7 @@ Agenda for the 9th of June (8 AM PST) [community call](https://github.com/Office
 - Latest in PnP PowerShell - [Erwin van Hunen](https://twitter.com/erwinvanhunen) ~10 min
 - Office 365 Add-in with groups authorization - [Luis Esteban Valencia](https://twitter.com/levalencia) ~10 min
 
-We have also opened up PnP usage survey to collect your input related the direction on the PnP program. Your input truly matters, so we would highly appreciate if you have time to answer to following survey
+We have also **opened up the PnP usage survey to collect your input** related on the direction of the PnP program. Your input truly matters, so we would highly appreciate if you have time to answer to following survey
 
 - [Office 365 Developer Patterns and Practices Usage Survey - June 2016](http://aka.ms/OfficeDevPnPSurvey)
 
@@ -19,11 +19,10 @@ If you have any questions, comments or feedback, please participate in our discu
 ### Provisioning Engine ###
 The first version of the [PnP remote provisioning engine](http://channel9.msdn.com/blogs/OfficeDevPnP/Introduction-to-PnP-site-remote-provisioning-engine) was released with the April release. For the June release we have continued to add new supported capabilities and made improvements from stability perspective for both Office 365 and on-premises. This list contains the main updates that have been added in the June release:
 * Bug fixes related on the on-premises support
-* Support to enable Ratings and Likes in list
 * Support for enabling drafts in lists
 * Set welcome page for site
 * Better lookup field support
-* Better root template detection for all oob site definitions
+* Better root template detection for all OOB site definitions
 * JSON formatter for template configuration
 * Testing and additional support for on-premises usage
 
@@ -35,8 +34,9 @@ The first version of the [PnP remote provisioning engine](http://channel9.msdn.c
     * Add multiple custom actions at once to site
     * Support for **indexed property bag values** added
     * Check for illegal characters for file, folder and site creation
+    * Updated unit tests to better support app-only and on-premises testing
     * Both **[PnP Core Nuget packages](https://www.nuget.org/packages?q=officedevpnp)** (cloud and on-premises) have been also updated accordingly.
-* **New** solution **[Provisioning.UX.App](https://github.com/OfficeDev/PnP/tree/dev/Solutions/Provisioning.UX.App)** which shows more comprehensive solution build around the PnP provisioning engine.
+* **New** solution **[Provisioning.UX.App](https://github.com/OfficeDev/PnP/tree/dev/Solutions/Provisioning.UX.App)** which shows a more comprehensive solution build around the PnP provisioning engine.
 * **New** sample **[Core.JSOM.BinaryUpload](https://github.com/OfficeDev/PnP/tree/master/Samples/Core.JSOM.BinaryUpload)** demonstrates how to upload binary files from SharePoint Hosted App to the host web.
 * **New** sample **[Core.ManageUserCustomActions](https://github.com/OfficeDev/PnP/tree/dev/Samples/Core.ManageUserCustomAction)** shows how to manage UserCustomActions Objects using a Form interface where is possible to include/edit/delete UserCustomActions.
 * **New** sample **[AzureAD.GroupAuthorization](https://github.com/OfficeDev/PnP/tree/dev/Samples/AzureAD.GroupAuthorization)** shows how to use windows Azure Active directory and the groups to authorize actions in your asp.net MVC app or Office 365 Add-In
@@ -119,15 +119,15 @@ Here's some statistics from the PnP repository. It's great to see the growing co
 
 ### Contributions
 
-![](http://i.imgur.com/15pGDZV.png)
+
 
 ### Traffic
 
-![](http://i.imgur.com/RLmy6gE.png)
+![](http://i.imgur.com/lwI6AAZ.png)
 
 ### Punch Card
 
-![](http://i.imgur.com/YcMLiOT.png)
+
 
 See [About Repository Graphs](https://help.github.com/articles/about-repository-graphs/) for more details on above statistics.
 
