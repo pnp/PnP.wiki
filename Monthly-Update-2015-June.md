@@ -2,8 +2,8 @@ The **Office 365 Developer Patterns and Practices** project was announced at the
 
 We will also cover the details of the latest release during our [June community call](https://github.com/OfficeDev/PnP/wiki/Community-call) on Tuesday June 9th. If you are interested on seeing some of the new samples in action and hear about the future then feel free to join that call.
 
-### Community call ###
-Agenda for the 9th of June [community call](https://github.com/OfficeDev/PnP/wiki/Community-call)
+### June 2015 monthly community call ###
+Agenda for the 9th of June (8 AM PST) [community call](https://github.com/OfficeDev/PnP/wiki/Community-call)
 - Summary on the June release and upcoming changes in program - [Vesa Juvonen](https://twitter.com/vesajuvonen) ~30 min
 - New provisioning solution using PnP engine - [Frank Marasco](https://twitter.com/frank_marasco) ~10 min
 - Latest in PnP PowerShell - [Erwin van Hunen](https://twitter.com/erwinvanhunen) ~10 min

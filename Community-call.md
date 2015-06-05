@@ -6,11 +6,19 @@ Times are in Central Europe (CET) and in Pacific Standard Time (PST).
 
 ---
 
-Next call on 12th of May. Lync link below or download the ICS file. 
+Next call on 9th of June (8 AM). Lync link below or download the [ICS file](https://www.yammer.com/itpronetwork/uploaded_files/32112139). 
 
-* April - June 2015. 2nd Tuesday of each month at 5 PM CET / 8 AM PST - Conference ID: 2611083
+* June 2015. 2nd Tuesday of each month at 5 PM CET / 8 AM PST - Conference ID: 2611083
 Lync link - https://join.microsoft.com/meet/vesaj/M4L6QF05
 [ICS Download](https://www.yammer.com/itpronetwork/uploaded_files/32112139) - At PnP Yammer group
+
+Agenda 
+- Summary on the June release and upcoming changes in program - [Vesa Juvonen](https://twitter.com/vesajuvonen) ~30 min
+- New provisioning solution using PnP engine - [Frank Marasco](https://twitter.com/frank_marasco) ~10 min
+- Latest in PnP PowerShell - [Erwin van Hunen](https://twitter.com/erwinvanhunen) ~10 min
+- Office 365 Add-in with groups authorization - [Luis Esteban Valencia](https://twitter.com/levalencia) ~10 min
+
+July call will be skipped, but the new calendar invite starting from August 2015 coming up soon.
 
 Check the suitable phone number for your from here: [https://join.microsoft.com/dialin](https://join.microsoft.com/dialin)
 
