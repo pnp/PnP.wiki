@@ -92,6 +92,7 @@ Here’s the list of most activate contributors (in alphabetical order) during t
 * Scot Hillier - [@ScotHillier](https://twitter.com/ScotHillier)
 * Stefan Bauer (n8d) - [@StfBauer](https://twitter.com/StfBauer)
 * Tobias Zimmergren (Tozit AB) - [@zimmergren](https://twitter.com/zimmergren)
+* Torsten Schuster 
 * Vladimir (OneBit Software)
 * *ZeBobo5* - GitHub alias
 
@@ -109,6 +110,7 @@ Here’s the list of Microsoft people who have been closely involved on the PnP 
 * Reeza Ali (Microsoft)
 * Ron Tielke (Microsoft)
 * Sami Nieminen (Microsoft)
+* Steven Follis (Microsoft) - [@steven_follis](https://twitter.com/steven_follis)
 * Steve Walker (Microsoft) - [@sharepointing](https://twitter.com/sharepointing)
 * Vesa Juvonen (Microsoft) - [@vesajuvonen](https://twitter.com/vesajuvonen)
 
