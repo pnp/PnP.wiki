@@ -5,9 +5,8 @@ We will also cover the details of the latest release during our [June community 
 ### June 2015 monthly community call ###
 Agenda for the 9th of June (8 AM PST) [community call](https://github.com/OfficeDev/PnP/wiki/Community-call)
 - Summary on the June release and upcoming changes in program - [Vesa Juvonen](https://twitter.com/vesajuvonen) ~30 min
-- New provisioning solution using PnP engine - [Frank Marasco](https://twitter.com/frank_marasco) ~10 min
-- Latest in PnP PowerShell - [Erwin van Hunen](https://twitter.com/erwinvanhunen) ~10 min
-- Possible 3rd demo - work in progress
+- New provisioning solution using PnP engine - [Frank Marasco](https://twitter.com/frank_marasco) ~20 min
+- 
 
 We have also **opened up the PnP usage survey to collect your input** related on the direction of the PnP program. Your input truly matters, so we would highly appreciate if you have time to answer to following survey
 
@@ -77,7 +76,7 @@ Here’s the list of most activate contributors (in alphabetical order) during t
 **Thank you for your assistance and contributions from the behalf of the community. You are making a difference!**
 
 * Akhilesh Nirapure (Rapid Circle) - [@AkhileshN](https://twitter.com/AkhileshN)
-* André Lage (Processlynx AG) 
+* André Lage (Processlynx AG) [@aaclage](https://twitter.com/@aaclage)
 * Arnold Boersma (Deloitte) - [@arnoldboersma](https://twitter.com/arnoldboersma)
 * Chirag Bhatia - [@chirag64](https://twitter.com/chirag64)
 * Erwin van Hunen (Knowit AB) - [@erwinvanhunen](https://twitter.com/erwinvanhunen)
