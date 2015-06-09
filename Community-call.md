@@ -13,10 +13,9 @@ Lync link - https://join.microsoft.com/meet/vesaj/M4L6QF05
 [ICS Download](https://www.yammer.com/itpronetwork/uploaded_files/32112139) - At PnP Yammer group
 
 Agenda 
-- Summary on the June release and upcoming changes in program - [Vesa Juvonen](https://twitter.com/vesajuvonen) ~30 min
-- New provisioning solution using PnP engine - [Frank Marasco](https://twitter.com/frank_marasco) ~10 min
-- Latest in PnP PowerShell - [Erwin van Hunen](https://twitter.com/erwinvanhunen) ~10 min
-- Office 365 Add-in with groups authorization - [Luis Esteban Valencia](https://twitter.com/levalencia) ~10 min
+* Summary on the June release and upcoming changes in program - Vesa Juvonen ~30 min
+* New provisioning solution using PnP engine - Frank Marasco ~20 min
+* Core.JSOM.BinaryUpload sample introduction - Stefan Bauer (n8d) - @StfBauer ~10 min
 
 July call will be skipped, but the new calendar invite starting from August 2015 coming up soon.
 
