@@ -61,11 +61,9 @@ The [Patterns and Practices Yammer Group](https://www.yammer.com/itpronetwork/#/
 
 # MSDN references
 
-Check also new SharePoint Online Solution Pack for branding and provisioning. This package contains also some examples, which originates from the Patterns and Practices reference implementations. Here's the direct links for the Solution Pack
+You can find official guidance at MSDN based on the work done in the PnP from following location:
+- [aka.ms/OfficeDevPnPMSDN](http://aka.ms/OfficeDevPnPMSDN)
 
-- [Download the package](http://www.microsoft.com/downloads/details.aspx?FamilyID=2c8011b0-441a-4bab-bf19-6b1009c7d8dd)
-- [MSDN Code Gallery](http://code.msdn.microsoft.com/SharePoint-2013-Sample-81b03d1e)
 
-You can find introduction to this SharePoint Online Solution Pack for branding and provisioning from following blog post - [Introduction to SharePoint Online Solution Pack for branding and provisioning released](http://t.co/QIkWNohEHe).
 
 
