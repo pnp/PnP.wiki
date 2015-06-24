@@ -13,4 +13,6 @@ Thanks for spending your time and energy to further enhance this project!
 # Contribution guidance for the code and articles 
 
 * Do not use emoticons in the code or articles
+* Submit one PR for specific changes, avoid combining too many commits to one pull request
+* Do not delete your feature branch before pull request has been processed by PnP core team
 
