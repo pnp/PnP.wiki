@@ -1,0 +1,28 @@
+<PnPUnitTestResults>
+  <PnPTestSummary>
+    <PnPConfigurationToTest>OnlineAppOnly</PnPConfigurationToTest>
+    <TestDate>Thursday, July 2, 2015</TestDate>
+    <TestTime>9:54 AM</TestTime>
+    <PnPBranch>dev</PnPBranch>
+    <VSBuildConfiguration>debug</VSBuildConfiguration>
+    <NumberOfTests>3</NumberOfTests>
+    <ElapsedTime>0h 0m 1s</ElapsedTime>
+    <FailedTests>1</FailedTests>
+    <SkippedTests>0</SkippedTests>
+    <PassedTests>2</PassedTests>
+    <MDResultFile>c:\temp\pnpwikibuild\PnPUnitTestResults-20150702-OnlineAppOnly-635714348461049581.md</MDResultFile>
+  </PnPTestSummary>
+  <PnPTestSummary>
+    <PnPConfigurationToTest>OnlineAppOnly</PnPConfigurationToTest>
+    <TestDate>Thursday, July 2, 2015</TestDate>
+    <TestTime>9:52 AM</TestTime>
+    <PnPBranch>dev</PnPBranch>
+    <VSBuildConfiguration>debug</VSBuildConfiguration>
+    <NumberOfTests>3</NumberOfTests>
+    <ElapsedTime>0h 0m 1s</ElapsedTime>
+    <FailedTests>1</FailedTests>
+    <SkippedTests>0</SkippedTests>
+    <PassedTests>2</PassedTests>
+    <MDResultFile>c:\temp\pnpwikibuild\PnPUnitTestResults-20150702-OnlineAppOnly-635714347795701281.md</MDResultFile>
+  </PnPTestSummary>
+</PnPUnitTestResults>
