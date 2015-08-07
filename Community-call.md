@@ -8,9 +8,10 @@ Times are in Central Europe (CET) and in Pacific Standard Time (PST).
 
 Next call on 9th of August (8 AM). Lync link below or download the [ICS file](http://aka.ms/OfficeDevPnPCall). 
 
-* June 2015. 2nd Tuesday of each month at 5 PM CET / 8 AM PST - Conference ID: 886787807
-Lync link - https://join.microsoft.com/meet/vesaj/8BNBZMDT
-[ICS Download](http://aka.ms/OfficeDevPnPCall) - under dev.office.com
+* June 2015. 2nd Tuesday of each month at 5 PM CET / 8 AM PST
+  * Conference ID: 886787807
+  * Lync link - https://join.microsoft.com/meet/vesaj/8BNBZMDT
+  * [ICS Download](http://aka.ms/OfficeDevPnPCall) - under dev.office.com
 
 Agenda 
 * Summary on the August release and upcoming changes in program - Vesa Juvonen ~30 min
