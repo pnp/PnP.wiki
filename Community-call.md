@@ -6,22 +6,26 @@ Times are in Central Europe (CET) and in Pacific Standard Time (PST).
 
 ---
 
-Next call on 9th of June (8 AM). Lync link below or download the [ICS file](https://www.yammer.com/itpronetwork/uploaded_files/32112139). 
+Next call on 9th of August (8 AM). Lync link below or download the [ICS file](http://aka.ms/OfficeDevPnPCall). 
 
-* June 2015. 2nd Tuesday of each month at 5 PM CET / 8 AM PST - Conference ID: 2611083
-Lync link - https://join.microsoft.com/meet/vesaj/M4L6QF05
-[ICS Download](https://www.yammer.com/itpronetwork/uploaded_files/32112139) - At PnP Yammer group
+* Generally 2nd Tuesday of each month at 5 PM CET / 8 AM PST between August 2015 and June 2016 with below connection information
+  * Conference ID: 886787807
+  * Lync link - https://join.microsoft.com/meet/vesaj/8BNBZMDT
+  * [ICS Download](http://aka.ms/OfficeDevPnPCall) - under dev.office.com
 
-Agenda 
-* Summary on the June release and upcoming changes in program - Vesa Juvonen ~30 min
-* New provisioning solution using PnP engine - Frank Marasco ~20 min
-* Core.JSOM.BinaryUpload sample introduction - Stefan Bauer (n8d) - @StfBauer ~10 min
-
-July call will be skipped, but the new calendar invite starting from August 2015 coming up soon.
+Agenda for August 11th
+* Summary on the August release and upcoming changes in program - Vesa Juvonen ~30 min
+  * Including PnP usage survey results from June community survey
+* New provisioning solution using PnP engine - [Erwin van Hunen](https://twitter.com/frank_marasco) ~15 min
+* Additional community demo (TBD) ~15 min
 
 Check the suitable phone number for your from here: [https://join.microsoft.com/dialin](https://join.microsoft.com/dialin)
 
 ---
+## June 2015 (9th) notes and material
+Recording of the call is available from the [PnP Channel 9 section](https://channel9.msdn.com/blogs/OfficeDevPnP/Office-365-Developer-Patterns-and-Practices-June-2015-Community-Call) and [presentation](https://github.com/OfficeDev/PnP-Guidance/blob/master/documentation/Community%20Calls/PnP%20Community%20Call%20-%202015%20June.pptx?raw=true) is available from the GitHub repo.
+
+
 ## May 2015 (12th) notes and material
 Recording of the call is available from the [PnP Channel 9 section](http://channel9.msdn.com/blogs/OfficeDevPnP/Office-365-Developer-Patterns-and-Practices-May-2015-Community-Call) and [presentation](https://github.com/OfficeDev/PnP-Guidance/blob/master/documentation/Community%20Calls/PnP%20Community%20Call%20-%202015%20May.pptx?raw=true) is available from the GitHub repo.
 
