@@ -212,4 +212,5 @@ Here's some statistics from the PnP repository. It's great to see the growing co
 See [About Repository Graphs](https://help.github.com/articles/about-repository-graphs/) for more details on above statistics.
 
 # Next steps #
-Following master merge will happen on 4th of September. August monthly community call is on 11th of August and next community call is on 8th of September following September master merge.
+* August monthly community call is on 11th of August for August release details
+* Following master merge will happen on 4th of September and September community call is on 8th of September 
