@@ -13,7 +13,7 @@ Next call on 9th of August (8 AM). Lync link below or download the [ICS file](ht
   * Lync link - https://join.microsoft.com/meet/vesaj/8BNBZMDT
   * [ICS Download](http://aka.ms/OfficeDevPnPCall) - under dev.office.com
 
-Agenda 
+Agenda for August 11th
 * Summary on the August release and upcoming changes in program - Vesa Juvonen ~30 min
   * Including PnP usage survey results from June community survey
 * New provisioning solution using PnP engine - [Erwin van Hunen](https://twitter.com/frank_marasco) ~15 min
