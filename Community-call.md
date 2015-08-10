@@ -6,7 +6,7 @@ Times are in Central Europe (CET) and in Pacific Standard Time (PST).
 
 ---
 
-Next call on 9th of August (8 AM). Lync link below or download the [ICS file](http://aka.ms/OfficeDevPnPCall). 
+Next call on 11th of August (8 AM). Lync link below or download the [ICS file](http://aka.ms/OfficeDevPnPCall). 
 
 * Generally 2nd Tuesday of each month at 5 PM CET / 8 AM PST between August 2015 and June 2016 with below connection information
   * Conference ID: 886787807
@@ -14,10 +14,10 @@ Next call on 9th of August (8 AM). Lync link below or download the [ICS file](ht
   * [ICS Download](http://aka.ms/OfficeDevPnPCall) - under dev.office.com
 
 Agenda for August 11th
-* Summary on the August release and upcoming changes in program - Vesa Juvonen ~30 min
+* Summary on the 2015 August release and upcoming changes in program - Vesa Juvonen ~30 min
   * Including PnP usage survey results from June community survey
-* New provisioning solution using PnP engine - [Erwin van Hunen](https://twitter.com/frank_marasco) ~15 min
-* Additional community demo (TBD) ~15 min
+* New provisioning solution using PnP engine - [Erwin van Hunen](https://twitter.com/erwinvanhunen) ~20 min
+* Using Azure for performance improvements with caching - [Erwin van Hunen](https://twitter.com/luise_valencia) ~10 min
 
 Check the suitable phone number for your from here: [https://join.microsoft.com/dialin](https://join.microsoft.com/dialin)
 
