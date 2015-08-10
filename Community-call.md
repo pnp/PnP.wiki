@@ -17,7 +17,7 @@ Agenda for August 11th
 * Summary on the 2015 August release and upcoming changes in program - Vesa Juvonen ~30 min
   * Including PnP usage survey results from June community survey
 * New provisioning solution using PnP engine - [Erwin van Hunen](https://twitter.com/erwinvanhunen) ~20 min
-* Using Azure for performance improvements with caching - [Erwin van Hunen](https://twitter.com/luise_valencia) ~10 min
+* Using Azure for performance improvements with caching - [Luis Esteban Valenci](https://twitter.com/luise_valencia) ~10 min
 
 Check the suitable phone number for your from here: [https://join.microsoft.com/dialin](https://join.microsoft.com/dialin)
 
