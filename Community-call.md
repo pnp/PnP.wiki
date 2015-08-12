@@ -6,22 +6,19 @@ Times are in Central Europe (CET) and in Pacific Standard Time (PST).
 
 ---
 
-Next call on 11th of August (8 AM). Lync link below or download the [ICS file](http://aka.ms/OfficeDevPnPCall). 
+Next call on 8th of September (8 AM PST). Lync link below or download the [ICS file](http://aka.ms/OfficeDevPnPCall). 
 
 * Generally 2nd Tuesday of each month at 5 PM CET / 8 AM PST between August 2015 and June 2016 with below connection information
   * Conference ID: 886787807
   * Lync link - https://join.microsoft.com/meet/vesaj/8BNBZMDT
   * [ICS Download](http://aka.ms/OfficeDevPnPCall) - under dev.office.com
 
-Agenda for August 11th
-* Summary on the 2015 August release and upcoming changes in program - Vesa Juvonen ~30 min
-  * Including PnP usage survey results from June community survey
-* New provisioning solution using PnP engine - [Erwin van Hunen](https://twitter.com/erwinvanhunen) ~20 min
-* Using Azure for performance improvements with caching - [Luis Esteban Valenci](https://twitter.com/luise_valencia) ~10 min
-
 Check the suitable phone number for your from here: [https://join.microsoft.com/dialin](https://join.microsoft.com/dialin)
 
 ---
+## Agenda for August 11th
+Recording of the call is available from the [PnP Channel 9 section](https://channel9.msdn.com/blogs/OfficeDevPnP/Office-365-Developer-Patterns-and-Practices-August-2015-Community-Call) and [presentation](https://github.com/OfficeDev/PnP-Guidance/blob/master/documentation/Community%20Calls/PnP%20Community%20Call%20-%202015%20August.pptx?raw=true) is available from the GitHub repo.
+
 ## June 2015 (9th) notes and material
 Recording of the call is available from the [PnP Channel 9 section](https://channel9.msdn.com/blogs/OfficeDevPnP/Office-365-Developer-Patterns-and-Practices-June-2015-Community-Call) and [presentation](https://github.com/OfficeDev/PnP-Guidance/blob/master/documentation/Community%20Calls/PnP%20Community%20Call%20-%202015%20June.pptx?raw=true) is available from the GitHub repo.
 
