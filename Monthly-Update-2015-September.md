@@ -6,7 +6,7 @@ We will also cover the details of the latest release during our [September commu
 Agenda for the 9th of September (8 AM PST) [community call](https://github.com/OfficeDev/PnP/wiki/Community-call):
 
 -  Summary on the September release and other updates in program - [Vesa Juvonen](https://twitter.com/vesajuvonen) ~30 min
-- Demo 1 (TBD) ~15 min
+- Mail Add-In For Outlook Using Office 365 APIs (ADAL.JS, ANGULARJS, WEBAPI, AZURE AD) - [Matej Vodopivc](https://twitter.com/matejvodopivc) ~15 min
 - Demo 2 (TBD) ~15 min
 
 If you have any questions, comments or feedback, please participate in our discussions in the [Office 365 Patterns and Practices Yammer group](http://aka.ms/OfficeDevPnPYammer) at [http://aka.ms/OfficeDevPnPYammer](http://aka.ms/OfficeDevPnPYammer). We already have more than 3200 members in this group with lively discussions on different add-in model related topics. This is the most active developer group in the Office 365 Technical network and we are definitely proud and thankful of this. 
