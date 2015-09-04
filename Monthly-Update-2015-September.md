@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 The **Office 365 Developer Patterns and Practices** project was announced at the end of July 2014 and there has been tremendous interest for the project since, which we truly appreciate! You can read more details around the history and future direction from our *one year blog post* at [dev.office.com](http://dev.office.com/blogs/first-year-of-office-365-dev-pnp). This month was slightly slower on the contributions, since we were also working on the repository structure updates. Still great stuff shared for others and significant updates on the samples, PnP engine, PowerShell and Core component. 
 
 We will also cover the details of the latest release during our [September community call](https://github.com/OfficeDev/PnP/wiki/Community-call) on Tuesday September 8th. If you are interested on seeing some of the new samples in action and hear about the future then feel free to join that call.
@@ -134,9 +133,3 @@ See [About Repository Graphs](https://help.github.com/articles/about-repository-
 # Next steps #
 * September monthly community call is on 8th of September for latest release details
 * Following master merge will happen on 2nd of October and October community call is on 13th of September 
-=======
-Additional notes for Monthly communications
-
-- Manual copy of the PRs from PnP to PnP-Sites-Core
-  - Mikael Svenson - https://github.com/OfficeDev/PnP/pull/1128
->>>>>>> c21aba0c11c57b6961970be411bb8fc348068d9e
