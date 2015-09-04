@@ -52,6 +52,12 @@ git checkout -b dev upstream/dev
 
 ![](http://i.imgur.com/iCtYONj.png)
 
+In case you get an error like "fatal: A branch named 'dev' already exists." you can simply point the existing dev branch to the upstream dev branch via:
+
+```
+git branch -u upstream/dev
+```
+
 Since this branch is tracking a remote branch that you're not allowed to commit changes to you'll need to create your branches for changes. It's **strongly advised to create a branch per feature/sample/change that you plan to do** because you can only create one pull request per branch (see later). Below command creates a branch of the tracked dev branch with name feature1. 
 
 ```
