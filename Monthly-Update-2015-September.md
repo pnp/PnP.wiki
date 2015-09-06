@@ -7,7 +7,7 @@ Agenda for the 9th of September (8 AM PST) [community call](https://github.com/O
 
 -  Summary on the September release and other updates in program - [Vesa Juvonen](https://twitter.com/vesajuvonen) ~30 min
 - Mail Add-In For Outlook Using Office 365 APIs (ADAL.JS, ANGULARJS, WEBAPI, AZURE AD) - [Matej Vodopivc](https://twitter.com/matejvodopivc) ~15 min
-- Demo 2 (TBD) ~15 min
+- Demonstration of "microsurvey" web part as add-in implementation - [Bob German](https://twitter.com/Bob1German) ~15 min
 
 If you have any questions, comments or feedback, please participate in our discussions in the [Office 365 Patterns and Practices Yammer group](http://aka.ms/OfficeDevPnPYammer) at [http://aka.ms/OfficeDevPnPYammer](http://aka.ms/OfficeDevPnPYammer). We already have more than 3200 members in this group with lively discussions on different add-in model related topics. This is the most active developer group in the Office 365 Technical network and we are definitely proud and thankful of this. 
 
@@ -91,7 +91,7 @@ Here’s the list of active contributors (in alphabetical order) during past mon
 * Paolo Pialorsi (PiaSys.com) - [@PaoloPia](https://twitter.com/PaoloPia)
 * Pascal Berger (IOZ AG) - [pascalberger](https://github.com/pascalberger)
 * Radi Atanassov (OneBit Software) - [@RadiAtanassov](https://twitter.com/RadiAtanassov)
-* Reto Stadelmann (GitHub alias)
+* Reto Stadelmann (IOZ AG) - [retostadelmann](https://github.com/retostadelmann)
 * Rodrigo Romano (Globant) - [http://rodrigoromano.net](http://rodrigoromano.net)
 * Sergei Sergeev - [s-KaiNet](https://github.com/s-KaiNet)
 * Tri Nguyen (QSsolutions) - [mtringuyen](https://github.com/mtringuyen)
