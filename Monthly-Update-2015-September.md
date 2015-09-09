@@ -78,7 +78,7 @@ Here’s the list of active contributors (in alphabetical order) during past mon
 
 **Thank you for your assistance and contributions from the behalf of the community. You are making a difference!**
 
-* •Anil-Lakhagoudar (Cognizant) - [Anil-Lakhagoudar](https://github.com/Anil-Lakhagoudar)
+* Anil-Lakhagoudar (Cognizant) - [Anil-Lakhagoudar](https://github.com/Anil-Lakhagoudar)
 * Erwin van Hunen (Knowit AB) - [@erwinvanhunen](https://twitter.com/erwinvanhunen)
 * Bob German (BlueMetal) - [Bob1German](https://twitter.com/Bob1German)
 * Ivan Vagunin (Knowit AB) - [@ivagunin](https://twitter.com/ivagunin)
