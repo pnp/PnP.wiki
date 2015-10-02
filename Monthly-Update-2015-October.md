@@ -84,7 +84,7 @@ There's already a significant amount of articles that has been added to the **[P
 
 
 ### PnP Guidance videos ###
-We did not also release any additional videos to our Channel 9 section at [http://aka.ms/OfficeDevPnPVideos](http://aka.ms/OfficeDevPnPVideos). This location contains already significant amount of detailed training material, demo videos and community call recordings.
+We did release two new videos to our Channel 9 section at http://aka.ms/OfficeDevPnPVideos. Both of the videos are related on the PnP add-in transformation training package, which contains ready to be used presentations, demos and hands on labs on the key topics around implementing typical SharePoint customizations using add-in model techniques. This location contains already significant amount of detailed training material, demo videos and community call recordings.
 
 - [PnP Add-In Transformation Training module 4: Building UX components with add-in model](https://channel9.msdn.com/blogs/OfficeDevPnP/PnP-Add-In-Transformation-Training-module-4-Building-UX-components-with-add-in-model)
 - [PnP Add-In Transformation Training module 7: User Personalization and One Drive for Business operations using add-in model](https://channel9.msdn.com/blogs/OfficeDevPnP/PnP-Add-In-Transformation-Training-module-7-User-Personalization-and-One-Drive-for-Business-operatio) 
