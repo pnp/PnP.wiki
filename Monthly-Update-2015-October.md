@@ -9,7 +9,7 @@ Agenda for the Tuesday 13th of October [community call](https://github.com/Offic
 - Real life enterprise development for customer projects using PnP - [KnowIt](http://www.knowitgroup.com/) - Mårten af Sandeberg ~15 min
 - External sharing API with CSOM - Introduction - [Vesa Juvonen](https://twitter.com/vesajuvonen) ~15 min
 
-If you have any questions, comments or feedback, please participate in our discussions in the [Office 365 Patterns and Practices Yammer group](http://aka.ms/OfficeDevPnPYammer) at [http://aka.ms/OfficeDevPnPYammer](http://aka.ms/OfficeDevPnPYammer). We already have more than 3200 members in this group with lively discussions on different add-in model related topics. This is the most active developer group in the Office 365 Technical network and we are definitely proud and thankful of this. 
+If you have any questions, comments or feedback, please participate in our discussions in the [Office 365 Patterns and Practices Yammer group](http://aka.ms/OfficeDevPnPYammer) at [http://aka.ms/OfficeDevPnPYammer](http://aka.ms/OfficeDevPnPYammer). We already have more than 3300 members in this group with lively discussions on different add-in model related topics. This is the most active developer group in the Office 365 Technical network and we are definitely proud and thankful of this. 
 
 ### New PnP Weekly Web Cast series introduced ###
 We'll start new PnP Weekly Web Cast with video releases on each Monday around key topics around the guidance or around hot topics from the community. We have already following scheduled for upcoming weeks as a preliminary plan. Videos will be released to the [PnP Channel 9 section](http://aka.ms/OfficeDevPnPVideos).
