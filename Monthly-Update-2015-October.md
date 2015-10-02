@@ -3,7 +3,7 @@ The **Office 365 Developer Patterns and Practices** project was announced at the
 We will also cover the details of the latest release during our October monthly community call on Tuesday October 13th. If you are interested on seeing some of the new samples in action and hear about the future fo this program, then feel free to join that call. You can download monthly recurring invite from http://aka.ms/OfficeDevPnPCall. 
 
 ### October 2015 monthly community call ###
-Agenda for the 13th of October (8 AM PST) [community call](https://github.com/OfficeDev/PnP/wiki/Community-call):
+Agenda for the Tuesday 13th of October [community call](https://github.com/OfficeDev/PnP/wiki/Community-call):
 
 -  Summary on the October release and other updates in program - [Vesa Juvonen](https://twitter.com/vesajuvonen) ~30 min
 - Real life enterprise development for customer projects using PnP - [KnowIt](http://www.knowitgroup.com/) - Mårten af Sandeberg ~15 min
