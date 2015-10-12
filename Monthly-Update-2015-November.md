@@ -1,7 +1,7 @@
 
 Persons to notice
 
-- Ken
+- Ken Domen 
 - https://github.com/s-KaiNet
 - https://github.com/PieterVeenstra
 - https://github.com/SchauDK
