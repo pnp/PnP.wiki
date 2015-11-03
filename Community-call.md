@@ -5,52 +5,10 @@ Starting from December 2014, we will also started recording these calls for enab
 Times are in Central Europe (CET) and in Pacific Standard Time (PST).
 
 ---
-
-Next call on 8th of September (8 AM PST). Lync link below or download the [ICS file](http://aka.ms/OfficeDevPnPCall). 
-
-* Generally 2nd Tuesday of each month at 5 PM CET / 8 AM PST between August 2015 and June 2016 with below connection information
-  * Conference ID: 886787807
-  * Lync link - https://join.microsoft.com/meet/vesaj/8BNBZMDT
-  * [ICS Download](http://aka.ms/OfficeDevPnPCall) - under dev.office.com
-
+You can download invite to the monthly calls from [http://aka.ms/OfficeDevPnPCall](http://aka.ms/OfficeDevPnPCall). Agenda will be released as part of the monthly release communications at [http://dev.office.com/blogs](http://dev.office.com/blogs).
 Check the suitable phone number for your from here: [https://join.microsoft.com/dialin](https://join.microsoft.com/dialin)
 
----
-## Agenda for August 11th
-Recording of the call is available from the [PnP Channel 9 section](https://channel9.msdn.com/blogs/OfficeDevPnP/Office-365-Developer-Patterns-and-Practices-August-2015-Community-Call) and [presentation](https://github.com/OfficeDev/PnP-Guidance/blob/master/documentation/Community%20Calls/PnP%20Community%20Call%20-%202015%20August.pptx?raw=true) is available from the GitHub repo.
-
-## June 2015 (9th) notes and material
-Recording of the call is available from the [PnP Channel 9 section](https://channel9.msdn.com/blogs/OfficeDevPnP/Office-365-Developer-Patterns-and-Practices-June-2015-Community-Call) and [presentation](https://github.com/OfficeDev/PnP-Guidance/blob/master/documentation/Community%20Calls/PnP%20Community%20Call%20-%202015%20June.pptx?raw=true) is available from the GitHub repo.
-
-
-## May 2015 (12th) notes and material
-Recording of the call is available from the [PnP Channel 9 section](http://channel9.msdn.com/blogs/OfficeDevPnP/Office-365-Developer-Patterns-and-Practices-May-2015-Community-Call) and [presentation](https://github.com/OfficeDev/PnP-Guidance/blob/master/documentation/Community%20Calls/PnP%20Community%20Call%20-%202015%20May.pptx?raw=true) is available from the GitHub repo.
-
-
-## April 2015 (14th) notes and material
-Recording of the call is available from the [PnP Channel 9 section](http://channel9.msdn.com/blogs/OfficeDevPnP/Office-365-Developer-Patterns-and-Practices-April-2015-Community-Call) and [presentation](https://github.com/OfficeDev/PnP-Guidance/blob/master/documentation/Community%20Calls/PnP%20Community%20Call%20-%202015%20April.pptx?raw=true) is available from the GitHub repo.
-
-## March 2015 (10th) notes and material
-Recording of the call is available from the [PnP Channel 9 section](http://channel9.msdn.com/blogs/OfficeDevPnP/Office-365-Developer-Patterns-and-Practices-March-2015-Community-Call) and [presentation](https://github.com/OfficeDev/PnP-Guidance/blob/master/documentation/Community%20Calls/PnP%20Community%20Call%20-%202015%20March.pptx?raw=true) is available from the GitHub repo.
-
-## February 2015 (10th) notes and material
-Recording of the call is available from the [PnP Channel 9 section](http://channel9.msdn.com/blogs/OfficeDevPnP/Office-365-Developer-Patterns-and-Practices-February-2015-Community-Call) and [presentation](https://github.com/OfficeDev/PnP-Guidance/blob/master/documentation/Community%20Calls/PnP%20Community%20Call%20-%202015%20February.pptx?raw=true) is available from the GitHub repo.
-
-## January 2015 (13th) notes and material
-Recording of the call is available from the [PnP Channel 9 section](http://channel9.msdn.com/blogs/OfficeDevPnP/Office-365-Developer-Patterns-and-Practices-January-2015-Community-Call) and [presentation](https://github.com/OfficeDev/PnP-Guidance/blob/master/documentation/Community%20Calls/PnP%20Community%20Call%20-%202015%20January.pptx?raw=true) is available from the GitHub repo.
-
-## December 2014 (16th) notes and material
-Recording of the call is available from the [PnP Channel 9 section](http://channel9.msdn.com/blogs/OfficeDevPnP/OfficeDevPnP-Dec-2014-CC) and [presentation](https://github.com/OfficeDev/PnP-Guidance/blob/master/documentation/Community%20Calls/PnP%20Community%20Call%20-%202014%20December.pptx?raw=true) is available from the GitHub repo.
-
-## November 2014 (11th) Notes and material
-Presentation used in [November call](https://github.com/OfficeDev/PnP-Guidance/blob/master/documentation/Community%20Calls/PnP%20Community%20Call%20-%202014%20November.pptx?raw=true) is available from the GitHub repo.
-
-## October 2014 (14th) - Notes and material 
-Presentation used in [October call](https://github.com/OfficeDev/PnP-Guidance/blob/master/documentation/Community%20Calls/PnP%20Community%20Call%20-%202014%20October.pptx?raw=true) is available from the GitHub repo.
-
-## September 2014 (16th) - Notes and material 
-Presentation used in [September call](https://github.com/OfficeDev/PnP-Guidance/blob/master/documentation/Community%20Calls/PnP%20Community%20Call%20-%202014%20September.pptx?raw=true) is available from the GitHub repo.
-
+You can find past call recordings from the [Office 365 Dev PnP Channel 9 video blog](http://aka.ms/OfficeDevPnPVideos). 
 
 ---
 
