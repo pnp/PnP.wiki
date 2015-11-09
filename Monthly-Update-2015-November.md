@@ -18,7 +18,7 @@ We'll start new PnP Weekly Web Cast with video releases on each Monday around ke
 - 19th of Oct - [Background job patterns - Remote timer jobs - Scenarios and approaches](http://dev.office.com/blogs/pnp-web-cast-remote-timer-job-framework)
 - 26th of Oct - [Using PnP PowerShell for automating tasks with Office 365](http://dev.office.com/blogs/introduction-to-office-365-dev-pnp-powershell)
 - 1st of Nov - [Introduction to Office Dev PnP Provisioning Engine](http://dev.office.com/blogs/introduction-to-office-365-dev-pnp-provisioning-engine)
-- 9th of Nov - Introduction to Office Dev PnP Partner Pack
+- 9th of Nov - [Introduction to Office Dev PnP Partner Pack](http://dev.office.com/blogs/introduction-to-office-365-dev-pnp-partner-pack)
 
 ## PnP repo's in GitHub
 There are quite a few different GitHub repositories under the PnP brand since we wanted to ensure that you can easily find and reuse what's relevant for you. We do also combine multiple solutions to one repository, so that you can more easily sync and get latest chanages of our released guidance and samples. 
