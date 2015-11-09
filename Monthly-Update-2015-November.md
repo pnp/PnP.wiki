@@ -12,7 +12,7 @@ Agenda for the Tuesday 10th of November [community call](http://aka.ms/OfficeDev
 If you have any questions, comments or feedback, please participate in our discussions in the [Office 365 Patterns and Practices Yammer group](http://aka.ms/OfficeDevPnPYammer) at [http://aka.ms/OfficeDevPnPYammer](http://aka.ms/OfficeDevPnPYammer). We already have more than 3400 members in this group with lively discussions on different add-in model related topics. This is the most active developer group in the Office 365 Technical network and we are definitely proud and thankful of this. 
 
 ### PnP Weekly Web Casts during last month ###
-We'll start new PnP Weekly Web Cast with video releases on each Monday around key topics around the guidance or around hot topics from the community. We have already following scheduled for upcoming weeks as a preliminary plan. Videos will be released to the [PnP Channel 9 section](http://aka.ms/OfficeDevPnPVideos).
+We started new PnP Weekly Web Cast with video releases on each Monday around key topics around the guidance or around hot topics from the community. All web casts will be to the [PnP Channel 9 section](http://aka.ms/OfficeDevPnPVideos).
 
 - 12th of Oct - [OneDrive for Business changes from customization perspective with latest changes](http://dev.office.com/blogs/pnp-web-cast-onedrive-for-business-customizations)
 - 19th of Oct - [Background job patterns - Remote timer jobs - Scenarios and approaches](http://dev.office.com/blogs/pnp-web-cast-remote-timer-job-framework)
