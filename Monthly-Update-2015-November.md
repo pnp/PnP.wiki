@@ -95,6 +95,7 @@ Here’s the list of active contributors (in alphabetical order) during past mon
 * Ivan Vagunin (KnowIt) - [@ivagunin](https://twitter.com/ivagunin)
 * Ken Domen (Nike) - [@kendomen](https://twitter.com/kendomen)
 * Lars Fernhomberg - [lafe](https://github.com/lafe)
+* Luis Mañez - [@luismanez](https://twitter.com/luismanez)
 * Massimo Prota (Rapid Circle) - [@massimoprota](https://twitter.com/massimoprota)
 * Michael Schau (WorkPoint A/S) - [@SchauDK](https://twitter.com/SchauDK)
 * Mårten af Sandeberg (KnowIT) - [afsandeberg](https://github.com/afsandeberg)
