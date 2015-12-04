@@ -146,13 +146,20 @@ Here's some statistics from the PnP, PnP PowerShell and PnP Sites Core (core com
 
 ### Statistics from PnP repository
 Activities are moving more and more to Core and PowerShell repositories, which are growing.
-TBD
+
+![](http://i.imgur.com/UfDRMs1.jpg)
+
+![](http://i.imgur.com/oVIngiM.jpg)
 
 ### PnP Sites Core repository
-TBD
+![](http://i.imgur.com/FEAnZFq.jpg)
+
+![](http://i.imgur.com/QiYbmIN.jpg)
 
 ### PnP PowerShell repository
-TBD
+![](http://i.imgur.com/lT4gtZ0.jpg)
+
+![](http://i.imgur.com/DuYg8uW.jpg)
 
 See [About Repository Graphs](https://help.github.com/articles/about-repository-graphs/) for more details on above statistics.
 
