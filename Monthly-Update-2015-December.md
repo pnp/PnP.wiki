@@ -7,7 +7,8 @@ We will also cover the details of the latest release during our December monthly
 Agenda for the Tuesday 8th of December [community call](http://aka.ms/OfficeDevPnPCall):
 
 -  Summary on the December release and other updates in program - [Vesa Juvonen](https://twitter.com/vesajuvonen) ~30 min 
-- Demos, demos, demos - TBD ~30 min
+-  Demo on the [Core.JavaScript](https://github.com/OfficeDev/PnP/tree/dev/Samples/Core.JavaScript) sample - Patrick Rodgers ~15 min
+- Q&A and feedback rounds on few ideas - ~15 min
 
 If you have any questions, comments or feedback, please participate in our discussions in the [Office 365 Patterns and Practices Yammer group](http://aka.ms/OfficeDevPnPYammer) at [http://aka.ms/OfficeDevPnPYammer](http://aka.ms/OfficeDevPnPYammer). We already have more than 3500 members in this group with lively discussions on different SharePoint and Office 365 development related topics. This is the most active developer group in the Office 365 Technical network and we are definitely proud and thankful of this. 
 
@@ -147,19 +148,19 @@ Here's some statistics from the PnP, PnP PowerShell and PnP Sites Core (core com
 ### Statistics from PnP repository
 Activities are moving more and more to Core and PowerShell repositories, which are growing.
 
-![](http://i.imgur.com/UfDRMs1.jpg)
+![](http://i.imgur.com/795jiB2.jpg)
 
 ![](http://i.imgur.com/oVIngiM.jpg)
 
 ### PnP Sites Core repository
 ![](http://i.imgur.com/FEAnZFq.jpg)
 
-![](http://i.imgur.com/QiYbmIN.jpg)
+![](http://i.imgur.com/YN9WxCx.jpg)
 
 ### PnP PowerShell repository
 ![](http://i.imgur.com/lT4gtZ0.jpg)
 
-![](http://i.imgur.com/DuYg8uW.jpg)
+![](http://i.imgur.com/jMBE7IL.jpg)
 
 See [About Repository Graphs](https://help.github.com/articles/about-repository-graphs/) for more details on above statistics.
 
