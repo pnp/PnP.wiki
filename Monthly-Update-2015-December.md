@@ -55,7 +55,10 @@ The first version of the [PnP remote provisioning engine](http://channel9.msdn.c
 * Overall quality and performance improvements
 * Improved on-premises support with CSOM version detection
 * Improved sub site handling logic
+* Fixes to item level security handling
+* Token handling improvements
 * General bug fixes cross the engine
+* Updated base templates for delta handling
 
 We are looking into implementing more significant update for the engine with new capabilities for the January 2016 release. Target is to support fully [new provisioning schema version](https://github.com/OfficeDev/pnp-provisioning-Schema/tree/201512), which is currently under review. 
  
@@ -66,10 +69,9 @@ There's also significant amount of general updates on the existing samples done 
 
 * **[PnP Core](https://github.com/OfficeDev/PnP/tree/master/OfficeDevPnP.Core)**: Lots of re-factoring done to improve code quality and completeness:
     * **provisioning engine updates** (see above)
-    * Added support for X.509 Certificate authentication in TimerJob 
-    * Permission handling optimization
-    * Improvements on UserCustomAction handling extensions
-    * Implement ToXML method for a template
+    * General bug fixing and quality improvements
+    * Improved theme / composed looks handling
+    * Improvements in user custom action handling
     * Removal of deprecated methods
     * Build and test automation improvements
     * Both **[PnP Core Nuget packages](https://www.nuget.org/packages?q=officedevpnp)** (cloud and on-premises) have been also updated accordingly.
