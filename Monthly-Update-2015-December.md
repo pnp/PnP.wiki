@@ -43,7 +43,7 @@ IT Pro and administration targeted work will be coordinated by [Neil Hodgkinson]
 
 New in **PnP Tools**
 * **New** solution **[UserProfile.MIMSync](https://github.com/OfficeDev/PnP-Tools/tree/master/Solutions/UserProfile.MIMSync)** provides a set of powershell commandlets to set-up Microsoft Identity Manager sync engine with SharePoint and to kick off sync on-demand. 
-* **New** script **[SharePoint.Hybrid.Configuration](https://github.com/OfficeDev/PnP-Tools/tree/master/Scripts/SharePoint.Hybrid.Configuration)** for use in configuring an outbound search hybrid experience between SharePoint 2013 Server and SharePoint Online. In preliminary testing this also works with TAP builds of SharePoint 2016. 
+* **New** script **[SharePoint.Hybrid.Search.Configuration](https://github.com/OfficeDev/PnP-Tools/tree/master/Scripts/SharePoint.Hybrid.Search.Configuration)** for use in configuring an outbound search hybrid experience between SharePoint 2013 Server and SharePoint Online. In preliminary testing this also works with TAP builds of SharePoint 2016. 
 
 ![](https://camo.githubusercontent.com/65a06ca7412456339a92dd0950b5faf4dcb823b0/687474703a2f2f692e696d6775722e636f6d2f644964735051492e6a7067)
 
