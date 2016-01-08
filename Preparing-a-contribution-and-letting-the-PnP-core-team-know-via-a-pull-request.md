@@ -52,7 +52,10 @@ At this point the PnP core team will get notified and someone will pick up your 
 
 ![](http://i.imgur.com/lOpLeoP.png)
 
-Once your pull request has been accepted you can reuse this branch for a new change or just delete it and create a new branch for the next change. Below you'll see how you can use the **Team Explorer** to delete a branch:
+Once your pull request has been accepted you can reuse this branch for a new change or just delete it and create a new branch for the next change. 
+>Notice: do _not_ delete your branch before your PR has been accepted and merged. We sometimes pull down your branch and test your changes on our own environment. It can also happen that we want you to make some small changes to your PR and you will have to do that in your branch. If you delete your branch before the PR is merged we unfortunately cannot process your PR.
+
+Below you'll see how you can use the **Team Explorer** to delete a branch:
 
 ![](http://i.imgur.com/3BArxdy.png)
 
