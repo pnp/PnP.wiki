@@ -116,7 +116,7 @@ Here’s the list of active contributors (in alphabetical order) during past mon
 * Ozmab GitHub alias - [ozmav](https://github.com/ozmav)
 * Pascal Berger (IOZ AG) - [pascalberger](https://github.com/pascalberger)
 * Paolo Pialorsi (PiaSys.com) - [@PaoloPia](https://twitter.com/PaoloPia)
-* pdemro GitHub alias - [pdemro](https://github.com/pdemro)
+* Phillip Demro - [pdemro](https://github.com/pdemro)
 * Radi Atanassov (OneBit Software) - [@RadiAtanassov](https://twitter.com/RadiAtanassov)
 * Raja Shekar Reddy Bhumireddy (InfoSys) - [rajashekarusa](https://github.com/rajashekarusa)
 * Roydon Gyles-Bedford - [rgylesbedford](https://github.com/rgylesbedford)
