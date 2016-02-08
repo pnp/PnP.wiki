@@ -4,7 +4,7 @@ The **Office 365 Developer Patterns and Practices** (PnP) program was announced 
 We will also cover the details of the latest release during our February 2016 monthly community call on Tuesday February 9th. If you are interested on seeing some of the new samples in action and hear about the future fo this program, then feel free to join that call. You can download monthly recurring invite from http://aka.ms/OfficeDevPnPCall. 
 
 ### February 2016 monthly community call ###
-Agenda for the Tuesday 12th of February [community call](http://aka.ms/OfficeDevPnPCall):
+Agenda for the Tuesday 9th of February [community call](http://aka.ms/OfficeDevPnPCall):
 
 -  Summary on the February release and other updates in program - [Vesa Juvonen](https://twitter.com/vesajuvonen) ~15-20 min 
 -  Demo on the [MicrosoftGraph.Office365.Generic](https://github.com/OfficeDev/PnP/tree/master/Samples/MicrosoftGraph.Office365.Generic) solution - [Paolo Pialorsi](https://twitter.com/vesajuvonen) ~15-20 min
