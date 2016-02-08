@@ -76,9 +76,9 @@ There's also significant amount of general updates on the existing samples done 
     * Preparations for SP2016 specific version - coming in March
     * 16 nuget package includes a dependency for the WindowsAzure.Storage and  Microsoft.Azure.ActiveDirectory.GraphClient nuget packages
     * Both **[PnP Core Nuget packages](https://www.nuget.org/packages?q=officedevpnp)** (cloud and on-premises) have been also updated accordingly.
-* **New** sample **[OutlookNotificationsAPI.WebAPI](https://github.com/OfficeDev/PnP/tree/master/Samples/OutlookNotificationsAPI.WebAPI)** which is ASP.NET Web API project validating and responding to Outlook Notifications - created with the Outlook Notifications REST API. The sample covers the concept of subscribing for notifications, validating notification URLs and inspecting the monitoried entities by calling the Outlook REST API using persisted tokens.
-* **New** sample **[MicrosoftGraph.Office365.Generic](https://github.com/OfficeDev/PnP/tree/master/Samples/MicrosoftGraph.Office365.Generic)** as generic sample solution which demonstrates typical operations with Microsoft Graph towards Calendar, Contacts, Files, Unified Groups and users.
-* **New** sample **[MicrosoftGraph.Office365.Simple.MailAndFiles](https://github.com/OfficeDev/PnP/tree/master/Samples/MicrosoftGraph.Office365.Simple.MailAndFiles)** as simplistic ASP.net MVC application to query personal emails and files using Microsoft Graph showing also dynamic querying of the information with ajax queries. Sample uses also Office UI Fabric to provide consistent user interface experience with standardized controls and presentation.
+* **New** sample **[OutlookNotificationsAPI.WebAPI](http://dev.office.com/patterns-and-practices-detail/7227)** which is ASP.NET Web API project validating and responding to Outlook Notifications - created with the Outlook Notifications REST API. The sample covers the concept of subscribing for notifications, validating notification URLs and inspecting the monitoried entities by calling the Outlook REST API using persisted tokens.
+* **New** sample **[MicrosoftGraph.Office365.Generic](http://dev.office.com/patterns-and-practices-detail/7225)** as generic sample solution which demonstrates typical operations with Microsoft Graph towards Calendar, Contacts, Files, Unified Groups and users.
+* **New** sample **[MicrosoftGraph.Office365.Simple.MailAndFiles](http://dev.office.com/patterns-and-practices-detail/7226)** as simplistic ASP.net MVC application to query personal emails and files using Microsoft Graph showing also dynamic querying of the information with ajax queries. Sample uses also Office UI Fabric to provide consistent user interface experience with standardized controls and presentation.
 * **New** console utility **[JDP Remediation - CSOM](https://github.com/OfficeDev/PnP-Transformation/tree/master/JDP%20Remediation%20-%20CSOM)** which can be used to discover or address typical add-in model transformation issues using CSOM operations.
 * **New** farm solution **[Feature activation blocker](https://github.com/OfficeDev/PnP-Transformation/tree/master/Feature%20activation%20blocker)** which can be used to block activation of features from the UI of SharePoint farm. Feature Id's and message shown for the end users can be configured dynamically.
 * Updated **[PnP-PowerShell Commands](https://github.com/OfficeDev/PnP-PowerShell)** with new CommandLets and with few fixes
@@ -106,7 +106,7 @@ We did release two new guidance video during this month on top of the new web ca
 - [Connecting to SharePoint Online from console application with Azure ADAL and PnP Core Component](https://channel9.msdn.com/blogs/OfficeDevPnP/Connecting-to-SharePoint-Online-from-console-application-with-Azure-AD-and-PnP-Core-Component)
 
 ## Key contributors for the February 2015 release
-Here’s the list of active contributors (in alphabetical order) during past month in PnP repositories. This was holiday season and still we had significant amount of contributions from the community, whcih we are highly greatful. PnP is really about building tooling togther with teh community for the community, so your contributions are highly valued cross the Office 365 customers, partners and obviously also at Microsoft. 
+Here’s the list of active contributors (in alphabetical order) during past month in PnP repositories. PnP is really about building tooling togther with teh community for the community, so your contributions are highly valued cross the Office 365 customers, partners and obviously also at Microsoft. 
 
 **Thank you for your assistance and contributions from the behalf of the community. You are making a difference!**
 
@@ -151,23 +151,23 @@ Here’s the list of Microsoft people who have been closely involved on the PnP 
 Here's some statistics from the PnP, PnP PowerShell and PnP Sites Core (core component) repository. There's visible impact of the GitHub re-structuring, which means that traffic and contributions are divided between multiple repositories.
 
 ### Statistics from PnP repository
-Due holiday season small drop on the visitor numbers, but that's as expected. In general traffic from PnP repository has also moved to other repositories after the splitting happened autumn 2015, whihc is as planned.
 
-![](http://i.imgur.com/TqlLu73.png)
+![](http://i.imgur.com/46BYHjR.png)
 
-![](http://i.imgur.com/LWinztU.png)
+![](http://i.imgur.com/ONlN0AE.png)
 
 ### PnP Sites Core repository
 
-![](http://i.imgur.com/T0SPdpe.png)
+![](http://i.imgur.com/cZw44ky.png)
 
-![](http://i.imgur.com/TQ6zbhc.png)
+![](http://i.imgur.com/F1n3lPz.png)
 
 ### PnP PowerShell repository
 
-![](http://i.imgur.com/SiHy4GH.png)
+![](http://i.imgur.com/LB7ZUAa.png)
 
-![](http://i.imgur.com/f9w9aDN.png)
+![](http://i.imgur.com/LV9CGTD.png)
+
 
 See [About Repository Graphs](https://help.github.com/articles/about-repository-graphs/) for more details on above statistics.
 
