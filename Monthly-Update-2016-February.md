@@ -6,9 +6,10 @@ We will also cover the details of the latest release during our February 2016 mo
 ### February 2016 monthly community call ###
 Agenda for the Tuesday 12th of February [community call](http://aka.ms/OfficeDevPnPCall):
 
--  Summary on the February release and other updates in program - [Vesa Juvonen](https://twitter.com/vesajuvonen) ~20-20 min 
--  Demo on the [Office365Api.Graph.Simple.MailAndFiles](https://github.com/OfficeDev/PnP/tree/master/Samples/Office365Api.Graph.Simple.MailAndFiles) solution - [Vesa Juvonen](https://twitter.com/vesajuvonen) ~15-20 min
+-  Summary on the February release and other updates in program - [Vesa Juvonen](https://twitter.com/vesajuvonen) ~15-20 min 
+-  Demo on the [MicrosoftGraph.Office365.Generic](https://github.com/OfficeDev/PnP/tree/master/Samples/MicrosoftGraph.Office365.Generic) solution - [Paolo Pialorsi](https://twitter.com/vesajuvonen) ~15-20 min
 -  Demo on the Provisioning Engine updates - [Erwin van Hunen](https://twitter.com/erwinvanhunen) ~15-20 min
+-  Unit tests in the PnP Core Component. How to perform daily unit tests with Office 365 - [Bert Jansen](https://twitter.com/O365Bert) ~15-20 min
 
 If you have any questions, comments or feedback, please participate in our discussions in the [Office 365 Patterns and Practices Yammer group](http://aka.ms/OfficeDevPnPYammer) at [http://aka.ms/OfficeDevPnPYammer](http://aka.ms/OfficeDevPnPYammer). We already have more than 3600 members in this group with lively discussions on different SharePoint and Office 365 development related topics. This is the most active developer group in the Office 365 Technical network and we are definitely proud and thankful of this. 
 
