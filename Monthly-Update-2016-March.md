@@ -14,7 +14,7 @@ Agenda for the Tuesday 8th of March [community call](http://aka.ms/OfficeDevPnPC
 If you have any questions, comments or feedback, please participate in our discussions in the [Office 365 Patterns and Practices Yammer group](http://aka.ms/OfficeDevPnPYammer) at [http://aka.ms/OfficeDevPnPYammer](http://aka.ms/OfficeDevPnPYammer). We already have more than 4000 members in this group with lively discussions on different SharePoint and Office 365 development related topics. This is the most active developer group in the Office 365 Technical network and we are definitely proud and thankful of this. 
 
 ### Spring 2016 PnP community survey ###
-We are conducting a community survey around the Office 365 Developer Patterns and Practices (PnP) program. Your input truly matter and we want to collect some feedback around the PnP initiative for the future direction. You can find this short survey from the following address. Survey will be open for feedback until Friday 11th of March 2016. Results and details will be shared with the community.
+We are conducting a community survey around the Office 365 Developer Patterns and Practices (PnP) program. Your input truly matters and we want to collect some feedback around the PnP initiative for the future direction. You can find this short survey from the following address. Survey will be open for feedback until Friday 11th of March 2016. Results and details will be shared with the community.
 
 - http://aka.ms/OfficeDevPnPSurvey
 
@@ -48,7 +48,7 @@ We started new PnP Weekly Web Cast on October 2015 and have continued releasing 
 ## PnP repo's in GitHub
 There are quite a few different GitHub repositories under the PnP brand since we wanted to ensure that you can easily find and reuse what's relevant for you. We do also combine multiple solutions to one repository, so that you can more easily sync and get latest chanages of our released guidance and samples. 
 
-In general we do recommend you to use the [PnP sample search tool](http://dev.office.com/patterns-and-practices-resources) at dev.office.com for locating relevant material for you. This should be easier and faster than trying to locate relevant material from GitHub. 
+In general, we do recommend you to use the [PnP sample search tool](http://dev.office.com/patterns-and-practices-resources) at dev.office.com for locating relevant material for you. This should be easier and faster than trying to locate relevant material from GitHub. 
 
 Here's the current repository structure, including short description for each of them. 
 
@@ -190,4 +190,6 @@ See [About Repository Graphs](https://help.github.com/articles/about-repository-
 # Next steps #
 * March 2016 monthly community call is on 8th of March at 8 AM PST / 5 PM CET for latest release details with demos - Download invite from http://aka.ms/OfficeDevPnPCall. 
 * Following master merge will happen on 8th of April and April community call is on 12th of April 2016 
+
+![](http://i.imgur.com/ZOBPJau.png)
 
