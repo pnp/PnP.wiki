@@ -58,10 +58,11 @@ In case you get an error like "fatal: A branch named 'dev' already exists." you 
 git branch -u upstream/dev
 ```
 
-Since this branch is tracking a remote branch that you're not allowed to commit changes to you'll need to create your branches for changes. It's **strongly advised to create a branch per feature/sample/change that you plan to do** because you can only create one pull request per branch (see later). Below command creates a branch of the tracked dev branch with name feature1. 
+Since this branch is tracking a remote branch that you're not allowed to commit changes to you'll need to create your branches for changes. It's **strongly advised to create a branch per feature/sample/change that you plan to do** because you can only create one pull request per branch (see later). Below command creates a branch of the tracked dev branch with name feature1 and pushes it to your forked repo in github (needed in order to be able to create a pull request later on).
 
 ```
 git checkout -b feature1 dev
+git push --set-upstream origin feature1
 ```
 
 ![](http://i.imgur.com/Ge8ukvr.png)
