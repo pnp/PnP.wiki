@@ -16,7 +16,7 @@ Once the forking has been done you'll find the PnP repo under your account with 
 This url is the same as the repository url, but then with a **.git** at the end as shown here: https://github.com/jansenbedemo/PnP.git.
 
 ## Cloning your forked PnP repository ##
-Before you can open the code in Visual Studio 2013 you'll need to clone the repository. This is something that can be done from within Visual Studio 2013. In Visual Studio open the **Team Explorer**, go to the **"Local Git Repositories"** section and enter the url of forked PnP repository plus select a directory that will contain the local copy of the PnP repository.
+Before you can open the code in Visual Studio 2013/2015 you'll need to clone the repository. This is something that can be done from within Visual Studio 2013/2015. In Visual Studio open the **Team Explorer**, go to the **"Local Git Repositories"** section and enter the url of forked PnP repository plus select a directory that will contain the local copy of the PnP repository.
 
 ![](http://i.imgur.com/MfrKIKa.png)
 
@@ -58,7 +58,7 @@ In case you get an error like "fatal: A branch named 'dev' already exists." you 
 git branch -u upstream/dev
 ```
 
-Since this branch is tracking a remote branch that you're not allowed to commit changes to you'll need to create your branches for changes. It's **strongly advised to create a branch per feature/sample/change that you plan to do** because you can only create one pull request per branch (see later). Below command creates a branch of the tracked dev branch with name feature1 and pushes it to your forked repo in github (needed in order to be able to create a pull request later on).
+Since this branch is tracking a remote branch that you're not allowed to commit changes to you'll need to create your branches for changes. It's **strongly advised to create a branch per feature/sample/change that you plan to do** because you can only create one pull request per branch (see later). Below command creates a branch of the tracked dev branch with name feature1.
 
 ```
 git checkout -b feature1 dev
@@ -67,7 +67,7 @@ git push --set-upstream origin feature1
 
 ![](http://i.imgur.com/Ge8ukvr.png)
 
-At this point you're ready to develop, but it's best that you publish your feature1 branch to the github server, this way you're code is stored centrally which means that other can work with your code but also that when your machine is lost your code isn't. This step is optional, but recommended. Go to Visual Studio 2013, open the **Team Explorer** and click on the right arrow next to the repository name. This will show a menu in which you can select **"Settings"**: 
+At this point you're ready to develop, but it's required that you publish your feature1 branch to the github server, this way you're code is stored centrally which means that other can work with your code but also that when your machine is lost your code isn't and this step is required if you want to create a pull request later on. Go to Visual Studio 2013/2015, open the **Team Explorer** and click on the right arrow next to the repository name. This will show a menu in which you can select **"Settings"**: 
 
 ![](http://i.imgur.com/u0wr9Re.png)
 
@@ -79,6 +79,10 @@ Final step is publishing the feature1 branch. Go via Team Explorer, Branches and
 
 ![](http://i.imgur.com/3Z9ehQC.png)
 
+If you want to publish your branch via command line then use the following:
+```
+git push --set-upstream origin feature1
+```
 
 ## Syncing your forked repository to keep it up-to-date with the upstream repository ##
 In the previous chapter you've setup a tracking branch which you now can use to update the feature branches you have in your forked repository. To refresh the feature1 branch with the latest developments in the PnP dev branch you can use the following steps:
