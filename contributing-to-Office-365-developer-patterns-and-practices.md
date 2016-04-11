@@ -1,5 +1,6 @@
 Office 365 Developer Patterns and Practices (PnP) is a **community project** and we really appreciate it if you would contribute by creating new samples, fixing bugs in existing code, updating documentation. The typical way to do this in GitHub is by **forking the Office 365 Developer Patterns and Practices repo**, make your changes and then **send them back via a pull request**. The below links will help you setup your environment and will explain how you can create a pull request.
 
+- [Web cast: how to contribute to Office Dev PnP](https://channel9.msdn.com/blogs/OfficeDevPnP/PnP-Web-Cast-How-to-contribute-to-Office-Dev-PnP-initiative)
 -  [Setting up your environment](https://github.com/OfficeDev/PnP/wiki/Setting-up-your-environment) for getting latest changes from GitHub using Visual Studio
 -  [Preparing a contribution and letting the PnP core team know via pull request](https://github.com/OfficeDev/PnP/wiki/Preparing-a-contribution-and-letting-the-PnP-core-team-know-via-a-pull-request) for contributing back (submissions are more than welcome)
 

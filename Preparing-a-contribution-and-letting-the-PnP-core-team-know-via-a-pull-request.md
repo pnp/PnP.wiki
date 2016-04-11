@@ -9,7 +9,7 @@ When you're done editing you want to commit the changes to git. Right click the 
 
 ![](http://i.imgur.com/vYkXsWd.png)
 
-Visual Studio 2013 will show the Team Explorer with the Changes page shown. Here you will see which changes are included/excluded and you'll have the option to add a commit message:
+Visual Studio 2013/2015 will show the Team Explorer with the Changes page shown. Here you will see which changes are included/excluded and you'll have the option to add a commit message:
 
 ![](http://i.imgur.com/Kn91pfD.png)
 
@@ -24,6 +24,11 @@ Clicking on the **"Sync"** link will bring you to the **Team Explorer** page nam
 Final step is pushing your changes to the github server. This is done by clicking the **"Push"** link:
 
 ![](http://i.imgur.com/5qboZmq.png)
+
+If you prefer to this step using command line then please use:
+```
+git push origin
+```
 
 ## Creating a pull request to submit your changes to the PnP team ##
 You created this nice new sample or fixed a bug and now you want to see your changes being included in the main PnP repository. To automate this process the concept of pull requests has been setup. You prepare your changes and notify the main PnP repository owners. They can *pull* your changes in the main repository, hence the name pull request.
@@ -53,11 +58,18 @@ At this point the PnP core team will get notified and someone will pick up your 
 ![](http://i.imgur.com/lOpLeoP.png)
 
 Once your pull request has been accepted you can reuse this branch for a new change or just delete it and create a new branch for the next change. 
->Notice: do _not_ delete your branch before your PR has been accepted and merged. We sometimes pull down your branch and test your changes on our own environment. It can also happen that we want you to make some small changes to your PR and you will have to do that in your branch. If you delete your branch before the PR is merged we unfortunately cannot process your PR.
+>Important: do *not* delete your branch before your PR has been accepted and merged. We sometimes pull down your branch and test your changes on our own environment. It can also happen that we want you to make some small changes to your PR and you will have to do that in your branch. If you delete your branch before the PR is merged we unfortunately cannot process your PR.
 
 Below you'll see how you can use the **Team Explorer** to delete a branch:
 
 ![](http://i.imgur.com/3BArxdy.png)
+
+You can also cleanup your branch using command line:
+```
+git push origin :feature1
+git checkout dev
+git branch –d feature1
+```
 
 ## Refreshing your forked repository with changes done in the main PnP repository ##
 When you've setup your forked repository you've taken a snapshot from the main PnP repository. Since the dev branch in the PnP repository is actively being updated, you'll want to frequently update your forked repository. In the previous "Setting up your environment" instructions we've setup your dev branch to track the dev branch in the main PnP repository: this makes it very easy to just **fetch** the updates:
@@ -67,5 +79,12 @@ When you've setup your forked repository you've taken a snapshot from the main P
 Fetching shows you what updates are waiting to be pulled in, to actually get these changes in you'll need to **pull** the changes which updates your local repository:
 
 ![](http://i.imgur.com/cqfbKEW.png)
+
+Using command line this is as simple as:
+```
+git merge upstream/dev
+```
+
+
 
 
