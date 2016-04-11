@@ -9,7 +9,7 @@ When you're done editing you want to commit the changes to git. Right click the 
 
 ![](http://i.imgur.com/vYkXsWd.png)
 
-Visual Studio 2013 will show the Team Explorer with the Changes page shown. Here you will see which changes are included/excluded and you'll have the option to add a commit message:
+Visual Studio 2013/2015 will show the Team Explorer with the Changes page shown. Here you will see which changes are included/excluded and you'll have the option to add a commit message:
 
 ![](http://i.imgur.com/Kn91pfD.png)
 
@@ -58,7 +58,7 @@ At this point the PnP core team will get notified and someone will pick up your 
 ![](http://i.imgur.com/lOpLeoP.png)
 
 Once your pull request has been accepted you can reuse this branch for a new change or just delete it and create a new branch for the next change. 
->Notice: do _not_ delete your branch before your PR has been accepted and merged. We sometimes pull down your branch and test your changes on our own environment. It can also happen that we want you to make some small changes to your PR and you will have to do that in your branch. If you delete your branch before the PR is merged we unfortunately cannot process your PR.
+>Important: do *not* delete your branch before your PR has been accepted and merged. We sometimes pull down your branch and test your changes on our own environment. It can also happen that we want you to make some small changes to your PR and you will have to do that in your branch. If you delete your branch before the PR is merged we unfortunately cannot process your PR.
 
 Below you'll see how you can use the **Team Explorer** to delete a branch:
 
@@ -79,5 +79,12 @@ When you've setup your forked repository you've taken a snapshot from the main P
 Fetching shows you what updates are waiting to be pulled in, to actually get these changes in you'll need to **pull** the changes which updates your local repository:
 
 ![](http://i.imgur.com/cqfbKEW.png)
+
+Using command line this is as simple as:
+```
+git merge upstream/dev
+```
+
+
 
 
