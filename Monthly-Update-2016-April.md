@@ -8,8 +8,8 @@ Agenda for the Tuesday 12th of April [community call](http://aka.ms/OfficeDevPnP
 
 -  Summary on the April release, community survey results and other updates in program - [Vesa Juvonen](https://twitter.com/vesajuvonen) ~20 min 
 -  Present planned PnP provisioning schema changes - [Paolo Pialorsi](https://twitter.com/paolopia) ~15-20 min
--  Community Demo - TBD ~15-20 min
--  Demo on [Tenant Information Portal](https://dev.office.com/patterns-and-practices-detail/9399) sample - [Waldek Mastykarz](https://twitter.com/waldekm) ~15-20 min
+-  Demo on [Governance.ExternalSharing](https://dev.office.com/patterns-and-practices-detail/9403) sample - Chandrasekar Natarajan (Microsoft) ~15-20 min
+-  Demo on [MicrosoftGraph.Office.QuickContacts](https://dev.office.com/patterns-and-practices-detail/9399) sample - [Waldek Mastykarz](https://twitter.com/waldekm) ~15-20 min
 
 If you have any questions, comments or feedback, please participate in our discussions in the [Office 365 Patterns and Practices Yammer group](http://aka.ms/OfficeDevPnPYammer) at [http://aka.ms/OfficeDevPnPYammer](http://aka.ms/OfficeDevPnPYammer). We already have more than 4000 members in this group with lively discussions on different SharePoint and Office 365 development related topics. This is the most active developer group in the Office 365 Technical network and we are definitely proud and thankful of this. 
 
