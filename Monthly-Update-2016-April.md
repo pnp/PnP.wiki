@@ -16,7 +16,7 @@ If you have any questions, comments or feedback, please participate in our discu
 ### Spring 2016 PnP community Survey Results ###
 We are conducated short community survey during March 2016 for getting additional input around the future direction of the PnP and to collect your feedback around the different aspects of PnP. Here's some high level results from the survey. We'll also cover the results more detailed in our monthly community call on 12th of April more detailed.
 
-![](http://i.imgur.com/BDWPTZr.png)
+![](http://i.imgur.com/Y2qYyJl.png)
 
 ### PnP Office Hours and Special Interest Group (SIG) for JavaScript development ###
 We started bi-weekly PnP Office Hours during February for addressing questions on how to contribute towards PnP. These are open discussions around what the Core team is doing and where the community members can assist. This time is also open for discussing aroung design decisions, challenges and possible issues in the PnP deliverables. You can download invite for the bi-weekly invite from following location. Recording of these Office Hours are shared in the [PnP Yammer group](http://aka.ms/OfficeDevPnPYammer) within 24 hours after the recording was done.
@@ -191,19 +191,19 @@ Here's some statistics from the PnP, PnP PowerShell and PnP Sites Core (core com
 
 ![](http://i.imgur.com/IPh3IVQ.png)
 
-![](http://i.imgur.com/A7z4ZbP.png)
+![](http://i.imgur.com/Vo4htgQ.png)
 
 ### PnP Sites Core repository
 
 ![](http://i.imgur.com/IhkSSpP.png)
 
-![](http://i.imgur.com/BdM0tyt.png)
+![](http://i.imgur.com/JfqTFHS.png)
 
 ### PnP PowerShell repository
 
 ![](http://i.imgur.com/PjEqVjN.png)
 
-![](http://i.imgur.com/fx40aQ9.png)
+![](http://i.imgur.com/XBRaawi.png)
 
 See [About Repository Graphs](https://help.github.com/articles/about-repository-graphs/) for more details on above statistics.
 
@@ -211,7 +211,7 @@ See [About Repository Graphs](https://help.github.com/articles/about-repository-
 * April 2016 monthly community call is on 12th of March at 8 AM PST / 5 PM CET for latest release details with demos - Download invite with detailed schedule for your time zone from http://aka.ms/OfficeDevPnPCall. 
 * Following master merge will happen on 6th of May and May community call is on 10th of May 2016 
 
-![](http://i.imgur.com/RykMlm2.png)
+![](http://i.imgur.com/B4kyR1W.png)
 
 
 ----------
