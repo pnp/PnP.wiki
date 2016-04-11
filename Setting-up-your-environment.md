@@ -62,7 +62,6 @@ Since this branch is tracking a remote branch that you're not allowed to commit 
 
 ```
 git checkout -b feature1 dev
-git push --set-upstream origin feature1
 ```
 
 ![](http://i.imgur.com/Ge8ukvr.png)
