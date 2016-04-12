@@ -14,7 +14,7 @@ Agenda for the Tuesday 12th of April [community call](http://aka.ms/OfficeDevPnP
 If you have any questions, comments or feedback, please participate in our discussions in the [Office 365 Patterns and Practices Yammer group](http://aka.ms/OfficeDevPnPYammer) at [http://aka.ms/OfficeDevPnPYammer](http://aka.ms/OfficeDevPnPYammer). We already have more than 4000 members in this group with lively discussions on different SharePoint and Office 365 development related topics. This is the most active developer group in the Office 365 Technical network and we are definitely proud and thankful of this. 
 
 ### Spring 2016 PnP community Survey Results ###
-We are conducated short community survey during March 2016 for getting additional input around the future direction of the PnP and to collect your feedback around the different aspects of PnP. Here's some high level results from the survey. We'll also cover the results more detailed in our monthly community call on 12th of April more detailed.
+We conducated short community survey during March 2016 for getting additional input around the future direction of the PnP and to collect your feedback around the different aspects of PnP. Here's some high level results from the survey. We'll also cover the results more detailed in our monthly community call on 12th of April more detailed.
 
 ![](http://i.imgur.com/Y2qYyJl.png)
 
