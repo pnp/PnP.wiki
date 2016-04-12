@@ -208,7 +208,7 @@ Here's some statistics from the PnP, PnP PowerShell and PnP Sites Core (core com
 See [About Repository Graphs](https://help.github.com/articles/about-repository-graphs/) for more details on above statistics.
 
 # Next steps #
-* April 2016 monthly community call is on 12th of March at 8 AM PST / 5 PM CET for latest release details with demos - Download invite with detailed schedule for your time zone from http://aka.ms/OfficeDevPnPCall. 
+* April 2016 monthly community call is on 12th of April at 8 AM PST / 5 PM CET for latest release details with demos - Download invite with detailed schedule for your time zone from http://aka.ms/OfficeDevPnPCall. 
 * Following master merge will happen on 6th of May and May community call is on 10th of May 2016 
 
 ![](http://i.imgur.com/B4kyR1W.png)
