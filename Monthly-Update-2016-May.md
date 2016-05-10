@@ -175,11 +175,10 @@ Here's the companies, which provided support for PnP initiative for this month b
 </tr>
 <tr>
 <td><img src="http://i.imgur.com/g4lHv43.png" /></td>
+<td><img src="http://i.imgur.com/MxPERgW.png" /></td>
 <td><img src="http://i.imgur.com/nH0mLg6.png" /></td>
-<td>&nbsp;</td>
 </tr>
 </table>
-
 
 **Microsoft people**
 Here’s the list of Microsoft people who have been closely involved on the PnP work during last month.
