@@ -132,7 +132,7 @@ Here’s the list of active contributors (in alphabetical order) during past mon
 * Camille Mercado (Perficient, Inc.) 
 * Derek Smith - [derek-smith](https://github.com/derek-smith)
 * Erwin van Hunen (Rencore) - [@erwinvanhunen](https://twitter.com/erwinvanhunen) 
-* Ivan Vagunin (KnowIt) - [@ivagunin](https://twitter.com/ivagunin) 
+* Ivan Vagunin (Knowit Oy) - [@ivagunin](https://twitter.com/ivagunin) 
 * Jerry Fetzer (Perficient) - [jcfetzer](https://github.com/jcfetzer)
 * Kristian Nagel - [thenail](https://github.com/thenail)
 * Lane Goolsby (ThreeWill) - [@lanegoolsby](https://twitter.com/lanegoolsby)
@@ -166,9 +166,11 @@ Here's the companies, which provided support for PnP initiative for this month b
 <tr>
 <td><img src="http://i.imgur.com/tJWbzm8.png" /></td>
 <td><img src="http://i.imgur.com/jg6ZKMI.png" /></td>
+<td><img src="http://i.imgur.com/iiwFaRj.png" /></td>
 <td><img src="http://i.imgur.com/qGQ2HKI.png" /></td>
 </tr>
 <tr>
+<td><img src="http://i.imgur.com/pRerRgg.jpg" /></td>
 <td><img src="http://i.imgur.com/MM3ZahM.png" /></td>
 <td><img src="http://i.imgur.com/cE93f1d.png" /></td>
 <td><img src="http://i.imgur.com/ZygNqHb.png" /></td>
@@ -177,8 +179,11 @@ Here's the companies, which provided support for PnP initiative for this month b
 <td><img src="http://i.imgur.com/g4lHv43.png" /></td>
 <td><img src="http://i.imgur.com/MxPERgW.png" /></td>
 <td><img src="http://i.imgur.com/nH0mLg6.png" /></td>
+<td>&nbsp;</td>
 </tr>
 </table>
+
+
 
 **Microsoft people**
 Here’s the list of Microsoft people who have been closely involved on the PnP work during last month.
