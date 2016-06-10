@@ -7,9 +7,9 @@ We will also cover the details of the latest release during our June 2016 [month
 Agenda for the Tuesday 14th of June [community call](http://aka.ms/OfficeDevPnPCall) at 8 AM PDT / 5 PM CET:
 
 -  Summary on the June release, community survey results and other updates in program - [Vesa Juvonen](https://twitter.com/vesajuvonen) ~20-25 min 
--  Demo on [ASP.net Core token handling](#) - Radi Atanossov ~10-15 min
+-  Demo on [ASP.net Core SP Token handling](http://dev.office.com/patterns-and-practices-detail/10979) - Radi Atanassov (OneBit Software) ~10-15 min
 -  Demo on [PnP JavaScript Core component](https://github.com/OfficeDev/PnP-JS-core) v1.0 and Yeoman template integration - Patrick Rodgers ~10-15 min
--  Demo on new file handling capabilities in SPO in [PnP PowerShell](https://github.com/OfficeDev/PnP-PowerShell) - Mårtens ~10-15 min
+-  Demo on new file handling capabilities in SPO in [PnP PowerShell](https://github.com/OfficeDev/PnP-PowerShell) - Mårten af Sandeberg (Knowit AB) ~10-15 min
 
 If you have any questions, comments or feedback, please participate in our discussions in the [Office 365 Patterns and Practices Yammer group](http://aka.ms/OfficeDevPnPYammer) at [http://aka.ms/OfficeDevPnPYammer](http://aka.ms/OfficeDevPnPYammer). We already have more than 4400 members in this group with lively discussions on different SharePoint and Office 365 development related topics. This is the most active developer group in the Office 365 Technical network and we are absolutely proud and thankful of that. 
 
@@ -202,19 +202,25 @@ Here's the companies, which provided support for PnP initiative for this month b
 <tr>
 <td><img src="http://i.imgur.com/tJWbzm8.png" /></td>
 <td><img src="http://i.imgur.com/jg6ZKMI.png" /></td>
-<td><img src="http://i.imgur.com/iiwFaRj.png" /></td>
-<td><img src="http://i.imgur.com/qGQ2HKI.png" /></td>
-</tr>
-<tr>
 <td><img src="http://i.imgur.com/pRerRgg.jpg" /></td>
-<td><img src="http://i.imgur.com/MM3ZahM.png" /></td>
-<td><img src="http://i.imgur.com/cE93f1d.png" /></td>
-<td><img src="http://i.imgur.com/ZygNqHb.png" /></td>
+<td><img src="http://i.imgur.com/sAx6auH.png" /></td>
 </tr>
 <tr>
-<td><img src="http://i.imgur.com/g4lHv43.png" /></td>
+<td><img src="http://i.imgur.com/qGQ2HKI.png" /></td>
+<td><img src="http://i.imgur.com/yOcIbUk.jpg" /></td>
+<td><img src="http://i.imgur.com/iiwFaRj.png" /></td>
+<td><img src="http://i.imgur.com/cE93f1d.png" /></td>
+</tr>
+<tr>
+<td><img src="http://i.imgur.com/MM3ZahM.png" /></td>
+<td><img src="http://i.imgur.com/ZygNqHb.png" /></td>
+<td><img src="http://i.imgur.com/b1IpOMd.jpg" /></td>
 <td><img src="http://i.imgur.com/MxPERgW.png" /></td>
+</tr>
+<tr>
 <td><img src="http://i.imgur.com/nH0mLg6.png" /></td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
 <td>&nbsp;</td>
 </tr>
 </table>
