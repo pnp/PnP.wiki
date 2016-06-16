@@ -220,7 +220,7 @@ Here's the companies, which provided support for PnP initiative for this month b
 <tr>
 <td><img src="http://i.imgur.com/MxPERgW.png" /></td>
 <td><img src="http://i.imgur.com/nH0mLg6.png" /></td>
-<td>&nbsp;</td>
+<td><img src="http://i.imgur.com/CanUYQD.png" /></td>
 <td>&nbsp;</td>
 </tr>
 </table>
