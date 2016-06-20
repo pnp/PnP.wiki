@@ -213,15 +213,15 @@ Here's the companies, which provided support for PnP initiative for this month b
 </tr>
 <tr>
 <td><img src="http://i.imgur.com/cE93f1d.png" /></td>
+<td><img src="http://i.imgur.com/TV2HgO5.png "/></td>
 <td><img src="http://i.imgur.com/MM3ZahM.png" /></td>
 <td><img src="http://i.imgur.com/ZygNqHb.png" /></td>
-<td><img src="http://i.imgur.com/b1IpOMd.jpg" /></td>
 </tr>
 <tr>
+<td><img src="http://i.imgur.com/b1IpOMd.jpg" /></td>
 <td><img src="http://i.imgur.com/MxPERgW.png" /></td>
 <td><img src="http://i.imgur.com/nH0mLg6.png" /></td>
 <td><img src="http://i.imgur.com/CanUYQD.png" /></td>
-<td>&nbsp;</td>
 </tr>
 </table>
 
