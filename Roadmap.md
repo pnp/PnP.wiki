@@ -24,6 +24,6 @@ Here's also some non-code or technical topics in our radar where help would be a
 * App model impact for enterprise architecture
 * Content migration for app model implementation
 
-We need **your help** on this to ensure that content is relevant for the field. If you have commitment and willingness to help the SharePoint community on this journey, please join us on this journey by contributing to the GitHub or simply by providing feedback using our [Yammer group](http://aka.ms/OfficeDevPnPYammer). Your input is vital for the success of this program.
+We need **your help** on this to ensure that content is relevant for the field. If you have commitment and willingness to help the SharePoint community on this journey, please join us on this journey by contributing to the GitHub or simply by providing feedback using [SharePoint Developer Group](http://aka.ms/sppnp-community) at Microsoft Tech Community. Your input is vital for the success of this program.
 
 Note also that especially for the provider hosted app side, all the generic .NET and ASP.net P&P guidance also applies, so check the [Patterns and Practices center](http://msdn.microsoft.com/en-us/library/ff921345.aspx) in the MSDN for the generic building blocks and patterns.

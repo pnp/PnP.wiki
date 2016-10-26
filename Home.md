@@ -20,7 +20,7 @@ You can find additional details on the Office 365 Developer Patterns and Practic
 
 _Notice_ that each of the samples and solutions has an accompanying read me file that outlines the info you need to know about the sample to get it set up and running.
 
-If you have any questions for the PnP core team members, please use the [Office 365 Developer Patterns and Practices Yammer Group](http://aka.ms/OfficeDevPnPYammer).
+If you have any questions for the PnP core team members, please use the [SharePoint Developer Group](http://aka.ms/sppnp-community) at Microsoft Tech Community.
 
 ***
 

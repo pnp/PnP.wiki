@@ -12,5 +12,5 @@ You can find past call recordings from the [Office 365 Dev PnP Channel 9 video b
 
 ---
 
-Discussion continues in the [PnP Yammer group](http://aka.ms/OfficeDevPnPYammer).
+Discussion continues in the [SharePoint Developer Group](http://aka.ms/sppnp-community) at Microsoft Tech Community.
 

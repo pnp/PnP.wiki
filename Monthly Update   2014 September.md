@@ -1,6 +1,6 @@
 Office 365 Developer Patterns and Practices project was announced on end of July 2014 and there has been tremendous interest for the project since, which has been great. We have received lot of valuable contributions from community and input on the overall planning. This wiki page is collecting the highlights from past month.
 
-Be sure to also check the latest discussions from the [Office 365 Patterns and Practices Yammer group](http://aka.ms/OfficeDevPnPYammer) at [http://aka.ms/OfficeDevPnPYammer](http://aka.ms/OfficeDevPnPYammer).
+Be sure to also check the latest discussions from the [SharePoint Developer Group](http://aka.ms/sppnp-community) at Microsoft Tech Community.
 
 ## Latest changes and topics 
 
