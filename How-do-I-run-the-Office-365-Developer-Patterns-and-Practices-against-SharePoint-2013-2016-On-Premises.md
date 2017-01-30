@@ -6,7 +6,7 @@ If you want to test these samples against SharePoint 2013 on-premises then you'l
 
 This will result in an error: *Unknow SharePoint version*.
 
-To fix this problem you'll first need to replace the referenced version 16 assemblies by their version 15 counterparts. Easiest is to delete them from the project and then add references to the [v15 assemblies that are part of PnP](https://github.com/OfficeDev/PnP-Sites-Core/tree/master/Assemblies/15).
+To fix this problem you'll first need to replace the referenced version 16 assemblies by their version 15 counterparts (or SP2016 versions). Easiest is to delete them from the project and then add references to the [v15 assemblies that are part of PnP](https://github.com/OfficeDev/PnP-Sites-Core/tree/master/Assemblies/15).
 
 ![](http://i.imgur.com/HPwJf1O.png)
 
