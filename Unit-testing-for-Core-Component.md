@@ -1,4 +1,4 @@
-Unit testing the Office Developer Patterns & Practices Core solution was definitely a challenge for us. Since it was grown from community code samples, most of the testing was done by refactoring similar code so it worked across many samples. The problem is that the [Core component](https://github.com/OfficeDev/PnP/tree/master/OfficeDevPnP.Core) has become more and more reliable and the method signatures are not tested unless we run individual tests. 
+Unit testing the Office Developer Patterns & Practices Core solution was definitely a challenge for us. Since it was grown from community code samples, most of the testing was done by refactoring similar code so it worked across many samples. The problem is that the [Core component](https://github.com/SharePoint/PnP-sites-core) has become more and more reliable and the method signatures are not tested unless we run individual tests. 
 
 Current model is to use so called "connected pattern" where we run unit tests against live tenant. Needed configuration is applied in the unit test initialization before the actual testing is started.
 
